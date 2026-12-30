@@ -107,6 +107,49 @@ class SoundManager {
       this.playTone(n, won ? 0.45 : 0.35, 'triangle', 0.11, idx * 0.09);
     });
   }
+
+  playStamp(tone = 'friendly') {
+    switch (tone) {
+      case 'friendly':
+        this.playTone(523.25, 0.12, 'sine', 0.09);
+        this.playTone(659.25, 0.16, 'sine', 0.09, 0.06);
+        break;
+      case 'praise':
+        this.playTone(587.33, 0.09, 'triangle', 0.1);
+        this.playTone(880, 0.14, 'triangle', 0.1, 0.055);
+        break;
+      case 'thanks':
+        this.playTone(659.25, 0.14, 'sine', 0.09);
+        this.playTone(783.99, 0.16, 'sine', 0.09, 0.06);
+        this.playTone(1046.5, 0.22, 'sine', 0.075, 0.12);
+        break;
+      case 'panic':
+        this.playTone(493.88, 0.1, 'sawtooth', 0.045);
+        this.playTone(392, 0.16, 'sawtooth', 0.045, 0.06);
+        break;
+      case 'pray':
+        this.playTone(587.33, 0.18, 'triangle', 0.085);
+        this.playTone(783.99, 0.22, 'triangle', 0.085, 0.07);
+        this.playTone(1174.66, 0.32, 'sine', 0.065, 0.14);
+        break;
+      case 'steal':
+        this.playTone(523.25, 0.1, 'triangle', 0.095);
+        this.playTone(659.25, 0.1, 'triangle', 0.095, 0.055);
+        this.playTone(783.99, 0.18, 'triangle', 0.1, 0.11);
+        break;
+      case 'taunt':
+        this.playTone(698.46, 0.09, 'square', 0.04);
+        this.playTone(880, 0.09, 'square', 0.04, 0.065);
+        this.playTone(1046.5, 0.18, 'triangle', 0.085, 0.13);
+        break;
+      case 'tease':
+        this.playTone(523.25, 0.12, 'triangle', 0.085);
+        this.playTone(466.16, 0.16, 'sine', 0.08, 0.08);
+        break;
+      default:
+        this.playTone(587.33, 0.12, 'sine', 0.085);
+    }
+  }
 }
 
 export const soundFx = new SoundManager();

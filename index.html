@@ -2,11 +2,14 @@
 <html lang="ja">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
     <title>放置めくり｜放置少女 × 百人一首 坊主めくり</title>
     <meta
       name="description"
-      content="放置少女の副将786キャラ（コラボ除く）を対戦相手に選べる百人一首・坊主めくりゲーム「放置めくり」。姫で場札を総取り、坊主で全没収、蝉丸の全員没収ルールや「放置オート」も搭載！"
+      content="放置少女の副将786キャラ（コラボ除く）と遊べる百人一首・坊主めくり「放置めくり」。2〜8人オンライン対戦・8色カラー識別・吹き出しスタンプ・放置オート搭載！"
     />
     <meta name="theme-color" content="#132B20" />
     <link
@@ -35,11 +38,14 @@
         </div>
 
         <nav class="header-actions" aria-label="メニュー">
+          <button type="button" id="btn-mode-cta" class="btn-mode-cta">
+            オンライン版はこちら
+          </button>
           <button type="button" id="btn-open-encyclopedia" class="btn-ghost">
-            副将図鑑
+            図鑑
           </button>
           <button type="button" id="btn-open-rules" class="btn-ghost">
-            ルール・百人一首
+            ルール
           </button>
           <button
             type="button"
@@ -61,112 +67,325 @@
           <p>副将データと百人一首を読み込んでいます…</p>
         </section>
 
-        <!-- Lobby View -->
-        <section id="lobby-view" class="lobby-grid hidden" aria-label="対局準備">
-          <!-- Opponent Setup -->
-          <div class="panel lobby-opponents-panel">
-            <div class="panel-head">
-              <div>
-                <h2>対戦相手を選ぶ</h2>
-                <p id="lobby-opponents-sub" class="panel-sub">枠をタップすると全786キャラ（コラボ除く）から指名できます</p>
+        <!-- Lobby View (Offline & Online tabs) -->
+        <section id="lobby-view" class="lobby-wrapper hidden" aria-label="対局準備">
+          <!-- Mode Switcher Bar -->
+          <div class="mode-tabs" role="tablist" aria-label="対戦モード">
+            <button
+              type="button"
+              id="tab-offline"
+              class="mode-tab active"
+              role="tab"
+              aria-selected="true"
+            >
+              オフライン（CPU戦）
+            </button>
+            <button
+              type="button"
+              id="tab-online"
+              class="mode-tab"
+              role="tab"
+              aria-selected="false"
+            >
+              オンライン（2〜8人ルーム）
+              <span id="online-status-badge" class="mode-pill mode-pill-bridge">Cloudflare版</span>
+            </button>
+          </div>
+
+          <!-- Offline Lobby Grid -->
+          <div id="offline-lobby-panel" class="lobby-grid">
+            <!-- Opponent Setup -->
+            <div class="panel lobby-opponents-panel">
+              <div class="panel-head">
+                <div>
+                  <h2>対戦相手を選ぶ</h2>
+                  <p id="lobby-opponents-sub" class="panel-sub">枠をタップすると全786キャラ（コラボ除く）から指名できます</p>
+                </div>
+                <div class="count-picker-wrap">
+                  <span class="count-picker-label">人数</span>
+                  <div class="segmented segmented-wrap" id="offline-player-count" role="group" aria-label="対戦人数">
+                    <button type="button" class="seg-btn" data-player-count="2">2</button>
+                    <button type="button" class="seg-btn" data-player-count="3">3</button>
+                    <button type="button" class="seg-btn active" data-player-count="4">4</button>
+                    <button type="button" class="seg-btn" data-player-count="5">5</button>
+                    <button type="button" class="seg-btn" data-player-count="6">6</button>
+                    <button type="button" class="seg-btn" data-player-count="7">7</button>
+                    <button type="button" class="seg-btn" data-player-count="8">8</button>
+                  </div>
+                </div>
               </div>
-              <div class="segmented" role="group" aria-label="対戦人数">
-                <button type="button" class="seg-btn" data-player-count="2">2人</button>
-                <button type="button" class="seg-btn" data-player-count="3">3人</button>
-                <button type="button" class="seg-btn active" data-player-count="4">4人</button>
+
+              <div id="opponent-slots" class="opponent-slots"></div>
+
+              <div class="quick-picks">
+                <span class="quick-label">おまかせ：</span>
+                <button type="button" id="btn-random-all" class="btn-chip">全786キャラ</button>
+                <button type="button" id="btn-random-top" class="btn-chip">EX / MR聖</button>
+                <button type="button" id="btn-random-ur" class="btn-chip">UR閃</button>
               </div>
             </div>
 
-            <div id="opponent-slots" class="opponent-slots"></div>
+            <!-- Player Profile & Rules -->
+            <div class="panel lobby-config-panel">
+              <h2>あなたの設定 &amp; ルール</h2>
 
-            <div class="quick-picks">
-              <span class="quick-label">おまかせ編成：</span>
-              <button type="button" id="btn-random-all" class="btn-chip">全786キャラから</button>
-              <button type="button" id="btn-random-top" class="btn-chip">EX / MR聖から</button>
-              <button type="button" id="btn-random-ur" class="btn-chip">UR閃から</button>
+              <div class="player-setup-box">
+                <button
+                  type="button"
+                  id="btn-pick-player-icon"
+                  class="player-icon-pick"
+                  title="あなたのアイコンを選ぶ"
+                >
+                  <div id="player-icon-preview" class="icon-frame rarity-default"></div>
+                  <span class="pick-hint">変更</span>
+                </button>
+                <div class="player-name-field">
+                  <label for="player-name-input">主将名</label>
+                  <input
+                    id="player-name-input"
+                    type="text"
+                    maxlength="16"
+                    value="主将"
+                    placeholder="名前を入力"
+                  />
+                </div>
+              </div>
+
+              <div class="color-picker-row">
+                <span class="color-picker-label">あなたの色</span>
+                <div id="offline-color-picker" class="color-swatches" role="group" aria-label="プレイヤーカラー選択"></div>
+              </div>
+
+              <div class="rules-list">
+                <label class="rule-toggle">
+                  <input type="checkbox" id="rule-semimaru" checked />
+                  <span>
+                    <strong>蝉丸ルール</strong>
+                    <small>10番・蝉丸で全員の手札を場に没収</small>
+                  </span>
+                </label>
+
+                <label class="rule-toggle">
+                  <input type="checkbox" id="rule-hime-extra" />
+                  <span>
+                    <strong>姫でもう1枚</strong>
+                    <small>姫を引いて場札を取ったら続けてめくれる</small>
+                  </span>
+                </label>
+
+                <label class="rule-toggle">
+                  <input type="checkbox" id="rule-emperor-extra" />
+                  <span>
+                    <strong>帝（天皇）でもう1枚</strong>
+                    <small>天智天皇など男性の天皇・上皇でもう1枚</small>
+                  </span>
+                </label>
+              </div>
+
+              <div class="speed-row">
+                <span class="speed-label">進行スピード</span>
+                <div class="segmented" role="group" aria-label="進行スピード">
+                  <button type="button" class="seg-btn active" data-speed="normal">ふつう</button>
+                  <button type="button" class="seg-btn" data-speed="fast">はやい</button>
+                  <button type="button" class="seg-btn" data-speed="turbo">爆速</button>
+                </div>
+              </div>
+
+              <button type="button" id="btn-start-game" class="btn-primary btn-start">
+                対局開始（百人一首 100枚）
+              </button>
+
+              <p class="copyright-note">
+                小倉百人一首の和歌（原文）はパブリックドメインです。札イラストは独自SVGで描画しています。
+              </p>
             </div>
           </div>
 
-          <!-- Player Profile & Rules -->
-          <div class="panel lobby-config-panel">
-            <h2>あなたの設定 &amp; ルール</h2>
+          <!-- Online Lobby Panel -->
+          <div id="online-lobby-panel" class="online-lobby hidden">
+            <!-- Entry View (Create / Join) -->
+            <div id="online-entry-view" class="online-entry-grid">
+              <div class="panel online-profile-panel">
+                <h2>オンライン対戦プロフィール</h2>
+                <p class="panel-sub">オフライン版と同じ名前・副将アイコン・色がそのまま使えます</p>
 
-            <div class="player-setup-box">
-              <button
-                type="button"
-                id="btn-pick-player-icon"
-                class="player-icon-pick"
-                title="あなたのアイコンを選ぶ"
-              >
-                <div id="player-icon-preview" class="icon-frame rarity-default"></div>
-                <span class="pick-hint">変更</span>
-              </button>
-              <div class="player-name-field">
-                <label for="player-name-input">主将名</label>
-                <input
-                  id="player-name-input"
-                  type="text"
-                  maxlength="16"
-                  value="主将"
-                  placeholder="名前を入力"
-                />
+                <div class="player-setup-box">
+                  <button
+                    type="button"
+                    id="btn-pick-online-icon"
+                    class="player-icon-pick"
+                    title="あなたのアイコンを選ぶ"
+                  >
+                    <div id="online-icon-preview" class="icon-frame rarity-default"></div>
+                    <span class="pick-hint">変更</span>
+                  </button>
+                  <div class="player-name-field">
+                    <label for="online-name-input">ニックネーム</label>
+                    <input
+                      id="online-name-input"
+                      type="text"
+                      maxlength="16"
+                      value="主将"
+                      placeholder="名前を入力"
+                    />
+                  </div>
+                </div>
+
+                <div class="color-picker-row">
+                  <span class="color-picker-label">希望カラー</span>
+                  <div id="online-entry-color-picker" class="color-swatches" role="group" aria-label="希望カラー"></div>
+                </div>
+              </div>
+
+              <div class="panel online-actions-panel">
+                <div class="online-card">
+                  <h3>ルームを作る（ホスト）</h3>
+                  <p class="panel-sub">人数は作成後いつでも 2〜8人に変更でき、空き枠にCPU副将も入れられます</p>
+
+                  <div class="count-picker-row">
+                    <span class="color-picker-label">定員</span>
+                    <div class="segmented segmented-wrap" id="online-create-capacity" role="group" aria-label="ルーム定員">
+                      <button type="button" class="seg-btn" data-create-max="2">2</button>
+                      <button type="button" class="seg-btn" data-create-max="3">3</button>
+                      <button type="button" class="seg-btn active" data-create-max="4">4</button>
+                      <button type="button" class="seg-btn" data-create-max="5">5</button>
+                      <button type="button" class="seg-btn" data-create-max="6">6</button>
+                      <button type="button" class="seg-btn" data-create-max="7">7</button>
+                      <button type="button" class="seg-btn" data-create-max="8">8</button>
+                    </div>
+                  </div>
+
+                  <button type="button" id="btn-create-room" class="btn-primary btn-start">
+                    新しいルームを作成
+                  </button>
+                </div>
+
+                <div class="online-divider"><span>または</span></div>
+
+                <div class="online-card">
+                  <h3>ルームに参加する</h3>
+                  <div class="join-room-row">
+                    <input
+                      id="join-room-code-input"
+                      type="text"
+                      maxlength="6"
+                      inputmode="text"
+                      autocomplete="off"
+                      placeholder="6文字コード（例: ABC234）"
+                    />
+                    <button type="button" id="btn-join-room" class="btn-secondary-light btn-join">
+                      参加
+                    </button>
+                  </div>
+                </div>
               </div>
             </div>
 
-            <div class="rules-list">
-              <label class="rule-toggle">
-                <input type="checkbox" id="rule-semimaru" checked />
-                <span>
-                  <strong>蝉丸ルール</strong>
-                  <small>10番・蝉丸で全員の手札を場に没収</small>
-                </span>
-              </label>
+            <!-- Room Waiting View -->
+            <div id="online-room-view" class="panel online-room-panel hidden">
+              <div class="room-top-bar">
+                <div class="room-code-box">
+                  <span class="room-code-label">ルームコード</span>
+                  <strong id="room-code-display">------</strong>
+                  <button type="button" id="btn-copy-invite" class="btn-chip">招待URLコピー</button>
+                </div>
+                <div class="room-status-wrap">
+                  <span id="room-conn-pill" class="conn-pill conn-connecting">接続中…</span>
+                  <span id="room-spectator-count" class="room-spec-count hidden">観戦 0人</span>
+                  <button type="button" id="btn-leave-room" class="btn-ghost-light btn-sm">退出</button>
+                </div>
+              </div>
 
-              <label class="rule-toggle">
-                <input type="checkbox" id="rule-hime-extra" />
-                <span>
-                  <strong>姫でもう1枚</strong>
-                  <small>姫を引いて場札を取ったら続けてめくれる</small>
-                </span>
-              </label>
+              <div class="room-body-grid">
+                <div class="room-seats-col">
+                  <div class="room-col-head">
+                    <h3>参加者（<span id="room-seat-count">0</span> / <span id="room-max-count">4</span>人）</h3>
+                    <button type="button" id="btn-add-bot" class="btn-chip">＋ CPU副将を追加</button>
+                  </div>
+                  <div id="online-seat-list" class="online-seat-list"></div>
 
-              <label class="rule-toggle">
-                <input type="checkbox" id="rule-emperor-extra" />
-                <span>
-                  <strong>帝（天皇）でもう1枚</strong>
-                  <small>天智天皇など男性の天皇・上皇でもう1枚</small>
-                </span>
-              </label>
-            </div>
+                  <div class="color-picker-row room-my-color-row">
+                    <span class="color-picker-label">あなたの色を変更</span>
+                    <div id="online-room-color-picker" class="color-swatches"></div>
+                  </div>
+                </div>
 
-            <div class="speed-row">
-              <span class="speed-label">進行スピード</span>
-              <div class="segmented" role="group" aria-label="進行スピード">
-                <button type="button" class="seg-btn active" data-speed="normal">ふつう</button>
-                <button type="button" class="seg-btn" data-speed="fast">はやい</button>
-                <button type="button" class="seg-btn" data-speed="turbo">爆速</button>
+                <div class="room-settings-col">
+                  <h3>ルーム設定</h3>
+                  <div class="count-picker-row">
+                    <span class="color-picker-label">定員（2〜8人）</span>
+                    <div class="segmented segmented-wrap" id="room-capacity-picker" role="group" aria-label="ルーム定員変更">
+                      <button type="button" class="seg-btn" data-room-max="2">2</button>
+                      <button type="button" class="seg-btn" data-room-max="3">3</button>
+                      <button type="button" class="seg-btn" data-room-max="4">4</button>
+                      <button type="button" class="seg-btn" data-room-max="5">5</button>
+                      <button type="button" class="seg-btn" data-room-max="6">6</button>
+                      <button type="button" class="seg-btn" data-room-max="7">7</button>
+                      <button type="button" class="seg-btn" data-room-max="8">8</button>
+                    </div>
+                  </div>
+
+                  <div class="rules-list">
+                    <label class="rule-toggle">
+                      <input type="checkbox" id="online-rule-semimaru" checked />
+                      <span>
+                        <strong>蝉丸ルール</strong>
+                        <small>全員の手札を場に没収</small>
+                      </span>
+                    </label>
+                    <label class="rule-toggle">
+                      <input type="checkbox" id="online-rule-hime-extra" />
+                      <span>
+                        <strong>姫でもう1枚</strong>
+                        <small>姫で場札を取ったら続けてめくる</small>
+                      </span>
+                    </label>
+                    <label class="rule-toggle">
+                      <input type="checkbox" id="online-rule-emperor-extra" />
+                      <span>
+                        <strong>帝でもう1枚</strong>
+                        <small>男性の天皇・上皇でもう1枚</small>
+                      </span>
+                    </label>
+                  </div>
+
+                  <button type="button" id="btn-online-start" class="btn-primary btn-start">
+                    今の人数で対局開始
+                  </button>
+                  <p id="online-host-hint" class="copyright-note">
+                    招待URLを送って友達を呼ぶか、「CPU副将を追加」で好きな人数にできます。
+                  </p>
+                </div>
               </div>
             </div>
-
-            <button type="button" id="btn-start-game" class="btn-primary btn-start">
-              対局開始（百人一首 100枚）
-            </button>
-
-            <p class="copyright-note">
-              小倉百人一首の和歌（原文）は保護期間満了のパブリックドメインです。札のイラストは当アプリ独自のSVG描画を使用しています。
-            </p>
           </div>
         </section>
 
         <!-- Game Table View -->
         <section id="game-view" class="game-view hidden" aria-label="対局テーブル">
+          <!-- Online Status Strip (online mode only) -->
+          <div id="online-game-bar" class="online-game-bar hidden">
+            <div class="ogb-left">
+              <span class="ogb-code">ルーム <strong id="game-room-code">------</strong></span>
+              <span id="game-conn-pill" class="conn-pill conn-connected">接続中</span>
+              <span id="game-spectator-banner" class="ogb-spec hidden">観戦中（スタンプは送れます）</span>
+            </div>
+            <div class="ogb-right">
+              <button type="button" id="btn-force-draw" class="btn-chip hidden">切断中の代理めくり</button>
+              <button type="button" id="btn-copy-invite-game" class="btn-chip">招待URL</button>
+            </div>
+          </div>
+
           <!-- Opponent Row -->
           <div id="table-opponents" class="table-opponents"></div>
 
-          <!-- Center Tatami Arena -->
-          <div class="tatami-arena">
+          <!-- Center Tatami Arena with Left/Right Stamp Speech Bubble Stages -->
+          <div class="tatami-arena" id="tatami-arena">
+            <div id="stamp-stage-left" class="stamp-stage stamp-stage-left" aria-live="polite"></div>
+            <div id="stamp-stage-right" class="stamp-stage stamp-stage-right" aria-live="polite"></div>
+
             <!-- Deck -->
-            <div class="pile-zone">
+            <div class="pile-zone pile-deck">
               <div class="pile-title">山札</div>
               <button
                 type="button"
@@ -178,7 +397,7 @@
                 <div class="deck-card-layer layer-1" aria-hidden="true"></div>
                 <div id="deck-top-face" class="deck-top-face"></div>
               </button>
-              <div class="pile-count">残り <strong id="deck-count">100</strong> 枚</div>
+              <div class="pile-count">残 <strong id="deck-count">100</strong></div>
             </div>
 
             <!-- Active Flip Stage -->
@@ -195,12 +414,12 @@
             </div>
 
             <!-- Field Discard Pool -->
-            <div class="pile-zone">
-              <div class="pile-title">場の札</div>
+            <div class="pile-zone pile-field">
+              <div class="pile-title">場札</div>
               <div id="field-stack" class="field-stack">
                 <div id="field-pile-visual" class="field-pile-empty">なし</div>
               </div>
-              <div class="pile-count">場の札 <strong id="field-count">0</strong> 枚</div>
+              <div class="pile-count">場 <strong id="field-count">0</strong></div>
             </div>
           </div>
 
@@ -211,41 +430,49 @@
 
           <!-- Player Dock -->
           <div class="player-dock" id="player-dock">
-            <div class="player-dock-info">
-              <div id="player-dock-avatar" class="icon-frame size-md rarity-default"></div>
-              <div class="player-dock-meta">
-                <div class="dock-name-row">
-                  <span id="player-dock-name" class="dock-name">主将</span>
-                  <span id="player-turn-badge" class="turn-badge">あなたの番</span>
+            <div class="player-dock-top">
+              <div class="player-dock-info">
+                <div id="player-dock-avatar" class="icon-frame size-md rarity-default"></div>
+                <div class="player-dock-meta">
+                  <div class="dock-name-row">
+                    <span id="player-dock-color-dot" class="color-dot" aria-hidden="true"></span>
+                    <span id="player-dock-name" class="dock-name">主将</span>
+                    <span id="player-turn-badge" class="turn-badge">あなたの番</span>
+                  </div>
+                  <div class="dock-hand-row">
+                    手札 <strong id="player-hand-count">0</strong> 枚
+                    <span id="player-delta" class="delta-pop"></span>
+                  </div>
                 </div>
-                <div class="dock-hand-row">
-                  手札 <strong id="player-hand-count">0</strong> 枚
-                  <span id="player-delta" class="delta-pop"></span>
-                </div>
+              </div>
+
+              <div class="player-dock-controls">
+                <button type="button" id="btn-draw-card" class="btn-primary btn-draw">
+                  札をめくる
+                </button>
+                <button
+                  type="button"
+                  id="btn-auto-play"
+                  class="btn-secondary"
+                  aria-pressed="false"
+                >
+                  放置オート OFF
+                </button>
+                <button type="button" id="btn-cycle-speed" class="btn-ghost-dark">
+                  速度: ふつう
+                </button>
+                <button type="button" id="btn-toggle-log" class="btn-ghost-dark">
+                  履歴
+                </button>
+                <button type="button" id="btn-back-lobby" class="btn-ghost-dark">
+                  戻る
+                </button>
               </div>
             </div>
 
-            <div class="player-dock-controls">
-              <button type="button" id="btn-draw-card" class="btn-primary btn-draw">
-                札をめくる
-              </button>
-              <button
-                type="button"
-                id="btn-auto-play"
-                class="btn-secondary"
-                aria-pressed="false"
-              >
-                放置オート OFF
-              </button>
-              <button type="button" id="btn-cycle-speed" class="btn-ghost-dark">
-                速度: ふつう
-              </button>
-              <button type="button" id="btn-toggle-log" class="btn-ghost-dark">
-                履歴
-              </button>
-              <button type="button" id="btn-back-lobby" class="btn-ghost-dark">
-                ロビー
-              </button>
+            <!-- 8-Stamp Quick Bar -->
+            <div class="stamp-bar-wrap">
+              <div id="stamp-bar" class="stamp-bar" role="group" aria-label="スタンプ送信"></div>
             </div>
           </div>
 
@@ -274,6 +501,46 @@
             <button type="button" id="btn-rematch" class="btn-primary">同じ相手でもう一戦</button>
             <button type="button" id="btn-change-opponents" class="btn-secondary-light">相手を選び直す</button>
             <button type="button" id="btn-result-log" class="btn-ghost-light">めくり履歴を見る</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Online Bridge Modal (shown on GitHub Pages when online URL is not yet linked) -->
+      <div id="online-bridge-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="bridge-title">
+        <div class="modal-card">
+          <div class="modal-head">
+            <div>
+              <h2 id="bridge-title">オンライン版（Cloudflare Workers）</h2>
+              <p class="modal-sub">GitHub Pages（オフライン版）と相互に行き来できます</p>
+            </div>
+            <button type="button" id="btn-close-bridge" class="btn-close" aria-label="閉じる">×</button>
+          </div>
+
+          <p class="bridge-desc">
+            2〜8人のリアルタイム通信対戦は、同じリポジトリの <strong>Cloudflare Workers（無料プラン対応・Durable Objects）</strong> で公開できます。
+          </p>
+
+          <div class="bridge-form">
+            <label for="bridge-url-input">公開済みのオンライン版 URL を設定</label>
+            <div class="join-room-row">
+              <input
+                id="bridge-url-input"
+                type="url"
+                placeholder="https://houchi-mekuri.xxxx.workers.dev"
+              />
+              <button type="button" id="btn-save-open-online" class="btn-primary btn-sm-pad">保存して開く</button>
+            </div>
+            <p class="copyright-note">一度保存すると、次から右上の「オンライン版はこちら」ボタンでワンタップ移動できます。</p>
+          </div>
+
+          <div class="bridge-steps">
+            <strong>まだデプロイしていない場合（約2分）</strong>
+            <ol>
+              <li>Cloudflare ダッシュボード → <b>Workers &amp; Pages</b> → <b>Create</b></li>
+              <li><b>Import a repository</b> で <code>T-matsumon/hcsj_nenga</code>（ブランチ <code>gh-pages</code>）を選択</li>
+              <li>そのまま <b>Deploy</b>（<code>wrangler.jsonc</code> と SQLite Durable Objects が自動認識されます）</li>
+              <li>発行された <code>*.workers.dev</code> URL を上の欄に入れて開く</li>
+            </ol>
           </div>
         </div>
       </div>
@@ -358,6 +625,9 @@
           <div id="poem-list" class="poem-list"></div>
         </div>
       </div>
+
+      <!-- Toast Notification -->
+      <div id="toast-banner" class="toast-banner hidden" role="status" aria-live="polite"></div>
     </div>
 
     <script type="module" src="js/main.js"></script>

@@ -43,10 +43,12 @@ export function createGameState({ players, deck, rules = {} }) {
     field: [],
     turnIndex: 0,
     turnCount: 0,
-    players: players.map((p) => ({
+    players: players.map((p, idx) => ({
       id: p.id,
       name: p.name,
       isHuman: Boolean(p.isHuman),
+      isBot: Boolean(p.isBot ?? !p.isHuman),
+      colorIndex: typeof p.colorIndex === 'number' ? p.colorIndex : idx % 8,
       character: p.character ?? null,
       hand: [],
       stats: {
@@ -164,6 +166,7 @@ export function drawCard(state) {
     playerId: actor.id,
     playerIndex: actorIndex,
     playerName: actor.name,
+    playerColorIndex: actor.colorIndex,
     isHuman: actor.isHuman,
     card,
     outcomeType,

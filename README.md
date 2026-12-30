@@ -1,44 +1,40 @@
-# 放置めくり（放置少女 × 小倉百人一首 坊主めくり）
+# 放置めくり
 
-放置少女の副将786キャラ（外部コラボ除外）を対戦相手に選べる、小倉百人一首の「坊主めくり」Webゲームです。  
-ビルドツール不要（HTML5 + ES Modules + CSS）のため、ローカルでも GitHub Pages でもそのまま動作します。
+**放置少女 × 小倉百人一首 坊主めくり**のブラウザゲームです。  
+GitHub Pages（オフライン版）と **Cloudflare Workers + Durable Objects（オンライン対戦版）** の両方に対応しており、右上ボタンから相互に行き来できます。
 
-## 主な機能
-- **コラボ除外の全786副将を収録**：Google Drive の `.webarchive` から抽出した副将データのうち、外部IP・実在タレントのコラボ47キャラ（15コラボ）を除外し、786キャラを [data/characters.json](data/characters.json) および `assets/characters/` にローカル保存済み
-- **自由な対戦相手編成**：2〜4人対戦対応。全786キャラの検索・レア度／職業フィルタ付きピッカー、または「全キャラ／EX・MR聖／UR閃」のおまかせ編成
-- **本格的な小倉百人一首・坊主めくり**：
-  - 殿（66枚）：1枚獲得
-  - 姫（21枚）：場の札をすべて総取り
-  - 坊主（12枚）：自分の手札をすべて場へ没収
-  - 蝉丸（1枚・ON/OFF可）：全員の手札を場へ没収！
-  - オプションルール：「姫でもう1枚」「帝（天皇）でもう1枚」
-- **放置オート＆速度切替**：自分の番も含めて自動でめくれる「放置オート」モード（ふつう／はやい／爆速）
-- **副将セリフ＆効果音**：職業（武将／謀士／弓将）に応じたリアクションセリフ、Web Audio API による札めくり・琴・鐘・琵琶の効果音（外部音声ファイル不要）
-- **副将図鑑＆百人一首全100首一覧**：786キャラ一覧と、カテゴリ別に絞り込める全100首の一覧付き
+- **オフライン版（GitHub Pages）**: https://t-matsumon.github.io/hcsj_nenga/
+- **コラボ除外の全786副将を収録**: [data/characters.json](data/characters.json) / `assets/characters/*.webp`（`128×128` WebP 最適化済み・計 3.42 MB）
+- **小倉百人一首 全100首（パブリックドメイン）**: [data/hyakunin_isshu.json](data/hyakunin_isshu.json) ＋独自SVG絵札
+- **8種スタンプ（左右吹き出し演出）**: `よろしく！` / `ナイス！` / `ありがと！` / `やばい…` / `姫こい！！` / `いただき♪` / `圧勝〜♪` / `どんまい`
+- **8色プレイヤーカラー識別**: 緋・瑠璃・山吹・若竹・藤・桜・浅葱・柿で席・行動バナー・吹き出し・履歴・結果を一目で識別
+- **2〜8人オンライン対戦**: 合言葉ルーム（6文字コード・招待URL）・定員変更・CPU副将補充・観戦・再接続対応
+- **スマホ最適化**: 片手操作しやすい 3カラム卓・横スクロール対戦相手バー・4×2 スタンプ配置
 
-## ローカル起動方法
+## Cloudflare Workers（オンライン版）の公開手順（無料プランOK）
 
-```bash
-python3 -m http.server 8000
-```
+リポジトリには [wrangler.jsonc](wrangler.jsonc)（`new_sqlite_classes` の Durable Objects 設定）と [.assetsignore](.assetsignore) が含まれているため、GitHub 連携だけで無料デプロイできます。
 
-ブラウザで `http://localhost:8000/` を開いて遊べます。
+1. Cloudflare ダッシュボード → **Workers & Pages** → **Create**
+2. **Import a repository** で `T-matsumon/hcsj_nenga` を選択し、ブランチを **`gh-pages`** に設定
+3. ビルド設定は空のまま **Deploy** を実行（`wrangler.jsonc` と `worker/index.js` が自動認識されます）
+4. 発行された `https://houchi-mekuri.<subdomain>.workers.dev` URL を、GitHub Pages 版右上の「オンライン版はこちら」ダイアログに入力・保存するとワンタップで移動できます（[js/config.js](js/config.js) の `DEFAULT_ONLINE_URL` に設定して固定することも可能です）。
 
-## キャラデータの再抽出
-
-新しい `.webarchive` ファイルからキャラ一覧とアイコンを再取得する場合（コラボ47キャラは自動除外され、不要になったアイコン画像も自動削除されます）：
+## ローカル動作確認・テスト
 
 ```bash
-python3 scripts/extract_webarchive.py /path/to/archive.webarchive
+# 単体テスト（エンジン・2〜8人ルーム・スタンプ・色重複防止・デッキ秘匿）
+node --test tests/online_room.test.mjs
+
+# ローカル開発サーバー（オフライン＋WebSocketオンライン両対応）
+node scripts/local_online_server.mjs --port 8787
+
+# 静的モード確認（GitHub Pages相当）
+node scripts/local_online_server.mjs --port 8788 --static-only
 ```
 
-## 著作権について
-- **小倉百人一首（和歌原文）**：藤原定家撰（13世紀成立）の古典作品であり、著作権保護期間は満了しています（パブリックドメイン）。
-- **札イラスト**：市販のかるた絵柄を転載せず、本アプリ独自の SVG ベクターイラストで描画しています。
-- **外部コラボキャラ**：版権リスク軽減のため、外部作品・実在タレントのコラボ47キャラを除外しています。
-- **副将データ・アイコン画像**：ユーザー提供の `.webarchive` からローカル取得しています。公開範囲・利用規約にはご留意ください。
+## 著作権・データについて
 
-## GitHub Pages デプロイ
-`.nojekyll` を配置した静的サイト構成のため、GitHubリポジトリの **Settings → Pages → Build and deployment → Deploy from a branch** で `main` / `/ (root)` を選択するだけで公開できます（ビルド不要）。
-
-公開URL：`https://t-matsumon.github.io/hcsj_nenga/`
+- **小倉百人一首（和歌原文）**: 著作権保護期間満了のパブリックドメイン
+- **札イラスト**: 独自のSVGベクター描画（[js/cardArt.js](js/cardArt.js)）
+- **副将データ・アイコン**: 外部IP／実在タレントのコラボ47キャラ（15コラボ）を除外し、786キャラを収録しています。

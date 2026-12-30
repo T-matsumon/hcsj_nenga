@@ -1,0 +1,10 @@
+.git
+.gitignore
+.nojekyll
+.assetsignore
+wrangler.jsonc
+worker
+scripts
+tests
+README.md
+package.json
