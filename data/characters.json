@@ -1,0 +1,5504 @@
+[
+  {
+    "id": "13431163",
+    "name": "音羽山穂",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/13431163.webp"
+  },
+  {
+    "id": "13429974",
+    "name": "神・織田信長",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/13429974.webp"
+  },
+  {
+    "id": "13338201",
+    "name": "幻・公孫サン",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/13338201.webp"
+  },
+  {
+    "id": "13284405",
+    "name": "［気まずい絶景］董卓",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/13284405.webp"
+  },
+  {
+    "id": "13271198",
+    "name": "魔・李斯",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/13271198.webp"
+  },
+  {
+    "id": "13205435",
+    "name": "幻・夏侯淵",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/13205435.webp"
+  },
+  {
+    "id": "13158513",
+    "name": "［カジノの饗宴］酒呑童子",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/13158513.webp"
+  },
+  {
+    "id": "13094564",
+    "name": "幻・馬雲リョク",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/13094564.webp"
+  },
+  {
+    "id": "13080153",
+    "name": "［子猫遊戯］司馬昭",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/13080153.webp"
+  },
+  {
+    "id": "13039714",
+    "name": "幻・馬超",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/13039714.webp"
+  },
+  {
+    "id": "12927501",
+    "name": "［遺水に映す星火］月見月夜光",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/12927501.webp"
+  },
+  {
+    "id": "12895343",
+    "name": "神・蘆屋道満",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12895343.webp"
+  },
+  {
+    "id": "12837629",
+    "name": "［頂上決戦］項羽",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/12837629.webp"
+  },
+  {
+    "id": "12837341",
+    "name": "月見月夜光",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/12837341.webp"
+  },
+  {
+    "id": "12836855",
+    "name": "幻・安倍晴明",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12836855.webp"
+  },
+  {
+    "id": "12787155",
+    "name": "魔・程普",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/12787155.webp"
+  },
+  {
+    "id": "12760088",
+    "name": "幻・黄忠",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/12760088.webp"
+  },
+  {
+    "id": "12733823",
+    "name": "［今宵に沈む］郭嘉",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/12733823.webp"
+  },
+  {
+    "id": "12692246",
+    "name": "幻・趙公明",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12692246.webp"
+  },
+  {
+    "id": "12638896",
+    "name": "幻・司馬懿",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/12638896.webp"
+  },
+  {
+    "id": "12623876",
+    "name": "［雨中の邂逅］明智光秀",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/12623876.webp"
+  },
+  {
+    "id": "12593743",
+    "name": "幻・鍾会",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/12593743.webp"
+  },
+  {
+    "id": "12571082",
+    "name": "神・ホウ統",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12571082.webp"
+  },
+  {
+    "id": "12553893",
+    "name": "［勝負一瞬］孫策",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/12553893.webp"
+  },
+  {
+    "id": "12525280",
+    "name": "幻・孫堅",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/12525280.webp"
+  },
+  {
+    "id": "12476659",
+    "name": "幻・袁紹",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/12476659.webp"
+  },
+  {
+    "id": "12451260",
+    "name": "［帰り道］墨麟",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/12451260.webp"
+  },
+  {
+    "id": "12438358",
+    "name": "神・貂蝉",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12438358.webp"
+  },
+  {
+    "id": "12382043",
+    "name": "墨麟",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/12382043.webp"
+  },
+  {
+    "id": "12391441",
+    "name": "魔・呂布",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/12391441.webp"
+  },
+  {
+    "id": "12371950",
+    "name": "［射撃マニア］滝川一益",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/12371950.webp"
+  },
+  {
+    "id": "12349347",
+    "name": "神・孫権",
+    "rarity": "EX",
+    "job": "弓将",
+    "icon": "assets/characters/12349347.webp"
+  },
+  {
+    "id": "12310506",
+    "name": "黄帝",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/12310506.webp"
+  },
+  {
+    "id": "12281577",
+    "name": "［月下の邂逅］嫦娥",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/12281577.webp"
+  },
+  {
+    "id": "12251196",
+    "name": "神・曹操",
+    "rarity": "EX",
+    "job": "謀士",
+    "icon": "assets/characters/12251196.webp"
+  },
+  {
+    "id": "12213795",
+    "name": "テュポーン",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/12213795.webp"
+  },
+  {
+    "id": "12193395",
+    "name": "［落花と剣］ケンエン",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/12193395.webp"
+  },
+  {
+    "id": "12158888",
+    "name": "ケンエン",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/12158888.webp"
+  },
+  {
+    "id": "12157480",
+    "name": "神・劉備",
+    "rarity": "EX",
+    "job": "武将",
+    "icon": "assets/characters/12157480.webp"
+  },
+  {
+    "id": "12123367",
+    "name": "［聖夜配達］真田幸村",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/12123367.webp"
+  },
+  {
+    "id": "12092837",
+    "name": "ティアマト",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/12092837.webp"
+  },
+  {
+    "id": "12064521",
+    "name": "［灼熱タイム］賈ク",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/12064521.webp"
+  },
+  {
+    "id": "12034977",
+    "name": "女媧",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/12034977.webp"
+  },
+  {
+    "id": "11989056",
+    "name": "［裏口の秘密］丁奉",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/11989056.webp"
+  },
+  {
+    "id": "11992631",
+    "name": "ヘラ",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11992631.webp"
+  },
+  {
+    "id": "11921675",
+    "name": "阿修羅",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/11921675.webp"
+  },
+  {
+    "id": "11906118",
+    "name": "［人狼ゲーム］張遼",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11906118.webp"
+  },
+  {
+    "id": "11860116",
+    "name": "閻羅王",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11860116.webp"
+  },
+  {
+    "id": "11847457",
+    "name": "［ドキドキ探偵］孔明",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11847457.webp"
+  },
+  {
+    "id": "11813892",
+    "name": "ギルガメッシュ",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11813892.webp"
+  },
+  {
+    "id": "11790632",
+    "name": "［熱烈な視線］張コウ",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/11790632.webp"
+  },
+  {
+    "id": "11765563",
+    "name": "稲荷神",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11765563.webp"
+  },
+  {
+    "id": "11738955",
+    "name": "［冷徹な裁判官］関羽",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11738955.webp"
+  },
+  {
+    "id": "11705648",
+    "name": "カグツチ",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/11705648.webp"
+  },
+  {
+    "id": "11695901",
+    "name": "［休息のオアシス］アミナ",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11695901.webp"
+  },
+  {
+    "id": "11672346",
+    "name": "バエル",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11672346.webp"
+  },
+  {
+    "id": "11649962",
+    "name": "［闇の診療所］華佗",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11649962.webp"
+  },
+  {
+    "id": "11633607",
+    "name": "アミナ",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/11633607.webp"
+  },
+  {
+    "id": "11599426",
+    "name": "ぬらりひょん",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11599426.webp"
+  },
+  {
+    "id": "11591223",
+    "name": "［巡遊ガイド］周瑜",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11591223.webp"
+  },
+  {
+    "id": "11572220",
+    "name": "アモン",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/11572220.webp"
+  },
+  {
+    "id": "11551111",
+    "name": "［夏の晴空］貂蝉",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11551111.webp"
+  },
+  {
+    "id": "11502944",
+    "name": "共工",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11502944.webp"
+  },
+  {
+    "id": "11484508",
+    "name": "［未熟な売り子］袁紹",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/11484508.webp"
+  },
+  {
+    "id": "11460095",
+    "name": "レヴィアタン",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11460095.webp"
+  },
+  {
+    "id": "11435327",
+    "name": "［甘い特訓］楊端和",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11435327.webp"
+  },
+  {
+    "id": "11404974",
+    "name": "ハデス",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/11404974.webp"
+  },
+  {
+    "id": "11385352",
+    "name": "［風と雪の愛恋］張飛",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11385352.webp"
+  },
+  {
+    "id": "11362293",
+    "name": "太白金星",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11362293.webp"
+  },
+  {
+    "id": "11341039",
+    "name": "［摘み食い］曹操",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11341039.webp"
+  },
+  {
+    "id": "11291064",
+    "name": "伏羲",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11291064.webp"
+  },
+  {
+    "id": "11263010",
+    "name": "［花札合縁］呉夫人",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11263010.webp"
+  },
+  {
+    "id": "11243260",
+    "name": "アヌビス",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11243260.webp"
+  },
+  {
+    "id": "11223518",
+    "name": "［酔わす按摩］豊臣秀吉",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11223518.webp"
+  },
+  {
+    "id": "11206057",
+    "name": "イザナギ",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11206057.webp"
+  },
+  {
+    "id": "11180647",
+    "name": "［黄泉侍］コマ",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11180647.webp"
+  },
+  {
+    "id": "11157526",
+    "name": "イザナミ",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/11157526.webp"
+  },
+  {
+    "id": "11132040",
+    "name": "［舞上がる獅子］立花宗茂",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/11132040.webp"
+  },
+  {
+    "id": "11114740",
+    "name": "コマ",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/11114740.webp"
+  },
+  {
+    "id": "11082562",
+    "name": "トール",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/11082562.webp"
+  },
+  {
+    "id": "11063154",
+    "name": "［酔わす蒸気］徳川家康",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/11063154.webp"
+  },
+  {
+    "id": "11044148",
+    "name": "アテナ",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/11044148.webp"
+  },
+  {
+    "id": "8452730",
+    "name": "劉禅",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452730.webp"
+  },
+  {
+    "id": "8452742",
+    "name": "司馬師",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452742.webp"
+  },
+  {
+    "id": "8452809",
+    "name": "上杉謙信",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452809.webp"
+  },
+  {
+    "id": "8452716",
+    "name": "真田幸村",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452716.webp"
+  },
+  {
+    "id": "8452753",
+    "name": "武田信玄",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452753.webp"
+  },
+  {
+    "id": "8452691",
+    "name": "于吉",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452691.webp"
+  },
+  {
+    "id": "8452734",
+    "name": "左慈",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452734.webp"
+  },
+  {
+    "id": "8452723",
+    "name": "孟獲",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452723.webp"
+  },
+  {
+    "id": "8452727",
+    "name": "今川義元",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452727.webp"
+  },
+  {
+    "id": "8452728",
+    "name": "張飛",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452728.webp"
+  },
+  {
+    "id": "8452744",
+    "name": "張角",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452744.webp"
+  },
+  {
+    "id": "8452714",
+    "name": "董卓",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452714.webp"
+  },
+  {
+    "id": "8452805",
+    "name": "呂布",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452805.webp"
+  },
+  {
+    "id": "8452709",
+    "name": "華佗",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452709.webp"
+  },
+  {
+    "id": "8452736",
+    "name": "孫権",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452736.webp"
+  },
+  {
+    "id": "8452803",
+    "name": "劉備",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452803.webp"
+  },
+  {
+    "id": "8452739",
+    "name": "曹操",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452739.webp"
+  },
+  {
+    "id": "8452747",
+    "name": "関羽",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452747.webp"
+  },
+  {
+    "id": "8452731",
+    "name": "袁紹",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452731.webp"
+  },
+  {
+    "id": "8452808",
+    "name": "趙雲",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452808.webp"
+  },
+  {
+    "id": "8452746",
+    "name": "孔明",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452746.webp"
+  },
+  {
+    "id": "8441554",
+    "name": "白起",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441554.webp"
+  },
+  {
+    "id": "11020492",
+    "name": "［下駄箱前の告白］夏侯淵",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/11020492.webp"
+  },
+  {
+    "id": "10984520",
+    "name": "三蔵法師",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10984520.webp"
+  },
+  {
+    "id": "10972923",
+    "name": "［犒いのグルメ］夏侯覇",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10972923.webp"
+  },
+  {
+    "id": "10956215",
+    "name": "セト",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/10956215.webp"
+  },
+  {
+    "id": "10934599",
+    "name": "［蘇りの鐘鳴］采薇",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/10934599.webp"
+  },
+  {
+    "id": "10894461",
+    "name": "孫悟空",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/10894461.webp"
+  },
+  {
+    "id": "10867482",
+    "name": "采薇",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/10867482.webp"
+  },
+  {
+    "id": "10834338",
+    "name": "［クリスマススター］黄忠",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10834338.webp"
+  },
+  {
+    "id": "10802842",
+    "name": "八百比丘尼",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10802842.webp"
+  },
+  {
+    "id": "10787835",
+    "name": "［青春の歌］玉藻前",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10787835.webp"
+  },
+  {
+    "id": "10767632",
+    "name": "ゼウス",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10767632.webp"
+  },
+  {
+    "id": "10747422",
+    "name": "［視力検査］夏侯惇",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10747422.webp"
+  },
+  {
+    "id": "10724609",
+    "name": "リリス",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10724609.webp"
+  },
+  {
+    "id": "10712495",
+    "name": "［恋と観覧車］太史慈",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10712495.webp"
+  },
+  {
+    "id": "10712496",
+    "name": "［少女と図書館］太史慈",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/10712496.webp"
+  },
+  {
+    "id": "10658461",
+    "name": "太乙真人",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10658461.webp"
+  },
+  {
+    "id": "10629613",
+    "name": "［悪戯の夜］王賁",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10629613.webp"
+  },
+  {
+    "id": "10608522",
+    "name": "ヘーラクレース",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/10608522.webp"
+  },
+  {
+    "id": "10587299",
+    "name": "［野点日和］孫権",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10587299.webp"
+  },
+  {
+    "id": "10567175",
+    "name": "聞仲",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10567175.webp"
+  },
+  {
+    "id": "10552325",
+    "name": "［海とメイド］佐々木小次郎",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10552325.webp"
+  },
+  {
+    "id": "10526187",
+    "name": "オーリーオーン",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/10526187.webp"
+  },
+  {
+    "id": "10485846",
+    "name": "［眠れぬ月夜］献帝",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/10485846.webp"
+  },
+  {
+    "id": "10421240",
+    "name": "［祈願の奇跡］敖祈",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/10421240.webp"
+  },
+  {
+    "id": "10402032",
+    "name": "キューピット",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/10402032.webp"
+  },
+  {
+    "id": "10368066",
+    "name": "［レインエピソード］雷震子",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10368066.webp"
+  },
+  {
+    "id": "10439449",
+    "name": "毘沙門天",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/10439449.webp"
+  },
+  {
+    "id": "10344725",
+    "name": "敖祈",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/10344725.webp"
+  },
+  {
+    "id": "10295723",
+    "name": "ミカエル",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/10295723.webp"
+  },
+  {
+    "id": "10278808",
+    "name": "［夏のスケッチ］孫尚香",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10278808.webp"
+  },
+  {
+    "id": "10255699",
+    "name": "［試着室］坂田金時",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10255699.webp"
+  },
+  {
+    "id": "10255698",
+    "name": "［カンフー少女］夏侯惇",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/10255698.webp"
+  },
+  {
+    "id": "10229281",
+    "name": "大黒天",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10229281.webp"
+  },
+  {
+    "id": "10210012",
+    "name": "［夏の水遊び］鍾会",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10210012.webp"
+  },
+  {
+    "id": "10186655",
+    "name": "大天狗",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/10186655.webp"
+  },
+  {
+    "id": "10150836",
+    "name": "［木漏れ日］濃姫",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/10150836.webp"
+  },
+  {
+    "id": "10133763",
+    "name": "炎帝",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/10133763.webp"
+  },
+  {
+    "id": "10124152",
+    "name": "［風呂大作戦］孫尚香",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/10124152.webp"
+  },
+  {
+    "id": "10124153",
+    "name": "［着ぐるみ］孫尚香",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10124153.webp"
+  },
+  {
+    "id": "10116239",
+    "name": "［トキメキ美術館］姜維",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/10116239.webp"
+  },
+  {
+    "id": "10086078",
+    "name": "ルシファー",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/10086078.webp"
+  },
+  {
+    "id": "10079140",
+    "name": "［旅立ち］星嵐",
+    "rarity": "MR",
+    "job": "その他",
+    "icon": "assets/characters/10079140.webp"
+  },
+  {
+    "id": "10078568",
+    "name": "［冬日は温泉］星嵐",
+    "rarity": "UR閃",
+    "job": "その他",
+    "icon": "assets/characters/10078568.webp"
+  },
+  {
+    "id": "10078569",
+    "name": "［秋日はデート］星嵐",
+    "rarity": "UR",
+    "job": "その他",
+    "icon": "assets/characters/10078569.webp"
+  },
+  {
+    "id": "10075288",
+    "name": "［夏日は水戯れ］星嵐",
+    "rarity": "SSR",
+    "job": "その他",
+    "icon": "assets/characters/10075288.webp"
+  },
+  {
+    "id": "10075287",
+    "name": "［春日はそよ風］星嵐",
+    "rarity": "SR",
+    "job": "その他",
+    "icon": "assets/characters/10075287.webp"
+  },
+  {
+    "id": "10074061",
+    "name": "星嵐",
+    "rarity": "R",
+    "job": "その他",
+    "icon": "assets/characters/10074061.webp"
+  },
+  {
+    "id": "10061928",
+    "name": "［夏の水遊び］韓当",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/10061928.webp"
+  },
+  {
+    "id": "10043577",
+    "name": "蚩尤",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/10043577.webp"
+  },
+  {
+    "id": "10008338",
+    "name": "［空想図書館］徐福",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/10008338.webp"
+  },
+  {
+    "id": "9949659",
+    "name": "スサノオ",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/9949659.webp"
+  },
+  {
+    "id": "9940365",
+    "name": "［青春の歌］董白",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/9940365.webp"
+  },
+  {
+    "id": "9923604",
+    "name": "［寝起き］清姫",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/9923604.webp"
+  },
+  {
+    "id": "9905167",
+    "name": "フレイヤ",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9905167.webp"
+  },
+  {
+    "id": "9865856",
+    "name": "［青い瞬間］馬雲リョク",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/9865856.webp"
+  },
+  {
+    "id": "9805064",
+    "name": "ロキ",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9805064.webp"
+  },
+  {
+    "id": "9777960",
+    "name": "［ライフツリー］ウッドハート",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/9777960.webp"
+  },
+  {
+    "id": "9748049",
+    "name": "オーディン",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/9748049.webp"
+  },
+  {
+    "id": "9694876",
+    "name": "［パーティータイム］魯班",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/9694876.webp"
+  },
+  {
+    "id": "9667356",
+    "name": "ウッドハート",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/9667356.webp"
+  },
+  {
+    "id": "9606751",
+    "name": "アーサー王",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/9606751.webp"
+  },
+  {
+    "id": "9556184",
+    "name": "ポセイドン",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/9556184.webp"
+  },
+  {
+    "id": "9510009",
+    "name": "［地下の恋歌］雪女",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/9510009.webp"
+  },
+  {
+    "id": "9437333",
+    "name": "月夜見",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9437333.webp"
+  },
+  {
+    "id": "9370996",
+    "name": "［雲裳霜映］楽進",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/9370996.webp"
+  },
+  {
+    "id": "9324546",
+    "name": "東君",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/9324546.webp"
+  },
+  {
+    "id": "9266243",
+    "name": "［シャドウの悪魔］嘉神澪影子",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/9266243.webp"
+  },
+  {
+    "id": "9194137",
+    "name": "天照大神",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9194137.webp"
+  },
+  {
+    "id": "9194136",
+    "name": "嘉神澪影子",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/9194136.webp"
+  },
+  {
+    "id": "9181019",
+    "name": "［聖夜の燭光］胡喜媚",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/9181019.webp"
+  },
+  {
+    "id": "9156108",
+    "name": "少司命",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9156108.webp"
+  },
+  {
+    "id": "9129159",
+    "name": "［メイドカフェ］孟獲",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/9129159.webp"
+  },
+  {
+    "id": "9085235",
+    "name": "木曾義仲",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/9085235.webp"
+  },
+  {
+    "id": "9080870",
+    "name": "アポロ",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/9080870.webp"
+  },
+  {
+    "id": "9039186",
+    "name": "アレス",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/9039186.webp"
+  },
+  {
+    "id": "9004413",
+    "name": "大司命",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/9004413.webp"
+  },
+  {
+    "id": "8958402",
+    "name": "［森と鹿の歌］小松姫",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8958402.webp"
+  },
+  {
+    "id": "8935566",
+    "name": "張昭",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8935566.webp"
+  },
+  {
+    "id": "8931129",
+    "name": "羲和",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/8931129.webp"
+  },
+  {
+    "id": "8918614",
+    "name": "［悪戯の夜］文鴦",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8918614.webp"
+  },
+  {
+    "id": "8894569",
+    "name": "重黎",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/8894569.webp"
+  },
+  {
+    "id": "8862565",
+    "name": "九天玄女",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/8862565.webp"
+  },
+  {
+    "id": "8834480",
+    "name": "［カジノの饗宴］大嶽丸",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8834480.webp"
+  },
+  {
+    "id": "8814590",
+    "name": "穴山小助",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8814590.webp"
+  },
+  {
+    "id": "8806069",
+    "name": "コウゲイ",
+    "rarity": "MR聖",
+    "job": "弓将",
+    "icon": "assets/characters/8806069.webp"
+  },
+  {
+    "id": "8789462",
+    "name": "［灼熱日焼け］孫堅",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8789462.webp"
+  },
+  {
+    "id": "8760695",
+    "name": "白沢",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/8760695.webp"
+  },
+  {
+    "id": "8691695",
+    "name": "［暗夜のバラ］服部半蔵",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8691695.webp"
+  },
+  {
+    "id": "8594123",
+    "name": "望月六郎",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8594123.webp"
+  },
+  {
+    "id": "8588590",
+    "name": "建御雷神",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/8588590.webp"
+  },
+  {
+    "id": "8575437",
+    "name": "［樹海の星川］宵燭",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8575437.webp"
+  },
+  {
+    "id": "8556292",
+    "name": "弁才天",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8556292.webp"
+  },
+  {
+    "id": "8525861",
+    "name": "雲中君",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/8525861.webp"
+  },
+  {
+    "id": "8514332",
+    "name": "宵燭",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8514332.webp"
+  },
+  {
+    "id": "8494606",
+    "name": "［夏の過ごし方］公孫サン",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8494606.webp"
+  },
+  {
+    "id": "8467221",
+    "name": "武蔵坊弁慶",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8467221.webp"
+  },
+  {
+    "id": "8461854",
+    "name": "マーリン",
+    "rarity": "MR聖",
+    "job": "謀士",
+    "icon": "assets/characters/8461854.webp"
+  },
+  {
+    "id": "8435236",
+    "name": "帝辛",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8435236.webp"
+  },
+  {
+    "id": "8400733",
+    "name": "ヴェルダンディ",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8400733.webp"
+  },
+  {
+    "id": "8335108",
+    "name": "［柔らかい時間］陸遜",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8335108.webp"
+  },
+  {
+    "id": "8452676",
+    "name": "細川ガラシャ",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452676.webp"
+  },
+  {
+    "id": "8245833",
+    "name": "ブリュンヒルド",
+    "rarity": "MR聖",
+    "job": "武将",
+    "icon": "assets/characters/8245833.webp"
+  },
+  {
+    "id": "8243845",
+    "name": "［無重力迷子］趙雲",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243845.webp"
+  },
+  {
+    "id": "8202989",
+    "name": "和泉式部",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8202989.webp"
+  },
+  {
+    "id": "8171769",
+    "name": "ブーディカ",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8171769.webp"
+  },
+  {
+    "id": "8452690",
+    "name": "筧十蔵",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452690.webp"
+  },
+  {
+    "id": "8105355",
+    "name": "百地丹波",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8105355.webp"
+  },
+  {
+    "id": "8243854",
+    "name": "［天籟］蔡文姫",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243854.webp"
+  },
+  {
+    "id": "8445089",
+    "name": "［癒しの天使］董奉",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445089.webp"
+  },
+  {
+    "id": "8227507",
+    "name": "レオニダス1世",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227507.webp"
+  },
+  {
+    "id": "8243777",
+    "name": "［蒼穹に歌えば］タリエシン",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243777.webp"
+  },
+  {
+    "id": "8452685",
+    "name": "北条政子",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452685.webp"
+  },
+  {
+    "id": "8227425",
+    "name": "紫式部",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227425.webp"
+  },
+  {
+    "id": "8441535",
+    "name": "タリエシン",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441535.webp"
+  },
+  {
+    "id": "8227423",
+    "name": "清少納言",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227423.webp"
+  },
+  {
+    "id": "8243791",
+    "name": "［森と鹿の歌］本多忠勝",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243791.webp"
+  },
+  {
+    "id": "8452687",
+    "name": "カン丘倹",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452687.webp"
+  },
+  {
+    "id": "8227397",
+    "name": "モーガン",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227397.webp"
+  },
+  {
+    "id": "8243789",
+    "name": "［星々の彩り］長庚",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243789.webp"
+  },
+  {
+    "id": "8445115",
+    "name": "［雪見温泉］張梁",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445115.webp"
+  },
+  {
+    "id": "8227398",
+    "name": "鬼谷子",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227398.webp"
+  },
+  {
+    "id": "8243844",
+    "name": "［春の息吹］楊貴妃",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243844.webp"
+  },
+  {
+    "id": "8441533",
+    "name": "長庚",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441533.webp"
+  },
+  {
+    "id": "8227422",
+    "name": "那須与一",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227422.webp"
+  },
+  {
+    "id": "8452684",
+    "name": "小西行長",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452684.webp"
+  },
+  {
+    "id": "8227407",
+    "name": "クレオパトラ7世",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227407.webp"
+  },
+  {
+    "id": "8243847",
+    "name": "［木漏れ日］妲己",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243847.webp"
+  },
+  {
+    "id": "8445216",
+    "name": "［修理屋］甘寧",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445216.webp"
+  },
+  {
+    "id": "8227385",
+    "name": "ベディヴィア",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227385.webp"
+  },
+  {
+    "id": "8243859",
+    "name": "［ｽｳｨｰﾄﾓｰﾒﾝﾂ］馬超",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243859.webp"
+  },
+  {
+    "id": "8227375",
+    "name": "韓非",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227375.webp"
+  },
+  {
+    "id": "8452693",
+    "name": "三好長慶",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452693.webp"
+  },
+  {
+    "id": "8227404",
+    "name": "ケイ",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227404.webp"
+  },
+  {
+    "id": "8243794",
+    "name": "［ゴシック回想録］白起",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243794.webp"
+  },
+  {
+    "id": "8227414",
+    "name": "ガレス",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227414.webp"
+  },
+  {
+    "id": "8445082",
+    "name": "［気が散る授業中］曹純",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445082.webp"
+  },
+  {
+    "id": "8227421",
+    "name": "ルシーナ",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227421.webp"
+  },
+  {
+    "id": "8243778",
+    "name": "［年の神］稲羽卯",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243778.webp"
+  },
+  {
+    "id": "8452675",
+    "name": "扁鵲",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452675.webp"
+  },
+  {
+    "id": "8227386",
+    "name": "大国主",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227386.webp"
+  },
+  {
+    "id": "8441528",
+    "name": "稲羽卯",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441528.webp"
+  },
+  {
+    "id": "8243843",
+    "name": "［聖夜の燭光］劉備",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243843.webp"
+  },
+  {
+    "id": "8470098",
+    "name": "［駄菓子の味］許攸",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470098.webp"
+  },
+  {
+    "id": "8227381",
+    "name": "ニニアン",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227381.webp"
+  },
+  {
+    "id": "8445110",
+    "name": "［恋焦がれる心］茶々",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445110.webp"
+  },
+  {
+    "id": "8243804",
+    "name": "［闌夜富貴花］雑賀孫市",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243804.webp"
+  },
+  {
+    "id": "8243793",
+    "name": "［問題児］ナタ",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243793.webp"
+  },
+  {
+    "id": "8452677",
+    "name": "大友宗麟",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452677.webp"
+  },
+  {
+    "id": "8227392",
+    "name": "ガウェイン",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227392.webp"
+  },
+  {
+    "id": "8243775",
+    "name": "［照映の姿］お市の方",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243775.webp"
+  },
+  {
+    "id": "8470096",
+    "name": "［気が散る授業中］伊籍",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470096.webp"
+  },
+  {
+    "id": "8227417",
+    "name": "ニヴィアン",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227417.webp"
+  },
+  {
+    "id": "8441413",
+    "name": "福島正則",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441413.webp"
+  },
+  {
+    "id": "8243846",
+    "name": "［雪見温泉］上杉謙信",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243846.webp"
+  },
+  {
+    "id": "8243842",
+    "name": "［冬の響き］王昭君",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243842.webp"
+  },
+  {
+    "id": "8452678",
+    "name": "宇喜多直家",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452678.webp"
+  },
+  {
+    "id": "8227390",
+    "name": "霍去病",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227390.webp"
+  },
+  {
+    "id": "8243855",
+    "name": "［悪戯の夜］程普",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243855.webp"
+  },
+  {
+    "id": "8445160",
+    "name": "［恋焦がれる心］徐庶",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445160.webp"
+  },
+  {
+    "id": "8243811",
+    "name": "［江淮夜泊］王貴人",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243811.webp"
+  },
+  {
+    "id": "8470091",
+    "name": "［気が散る授業中］程遠志",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470091.webp"
+  },
+  {
+    "id": "8227413",
+    "name": "パーシヴァル",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227413.webp"
+  },
+  {
+    "id": "8441408",
+    "name": "蒙毅",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441408.webp"
+  },
+  {
+    "id": "8243802",
+    "name": "［喧嘩上等］織田信長",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243802.webp"
+  },
+  {
+    "id": "8452688",
+    "name": "島左近",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452688.webp"
+  },
+  {
+    "id": "8441460",
+    "name": "班超",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441460.webp"
+  },
+  {
+    "id": "8227389",
+    "name": "李斯",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227389.webp"
+  },
+  {
+    "id": "8227396",
+    "name": "おつう",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227396.webp"
+  },
+  {
+    "id": "8445189",
+    "name": "［深夜の食堂］孔融",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445189.webp"
+  },
+  {
+    "id": "8445158",
+    "name": "［柔らかい時間］馬謖",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445158.webp"
+  },
+  {
+    "id": "8243799",
+    "name": "［時海迷路］孫ピン",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243799.webp"
+  },
+  {
+    "id": "8243787",
+    "name": "［デートタイム］最上義光",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243787.webp"
+  },
+  {
+    "id": "8441559",
+    "name": "孫ピン",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441559.webp"
+  },
+  {
+    "id": "8243805",
+    "name": "［夏の潮騒］太公望",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243805.webp"
+  },
+  {
+    "id": "8452686",
+    "name": "高坂昌信",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452686.webp"
+  },
+  {
+    "id": "8227418",
+    "name": "モルドレッド",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227418.webp"
+  },
+  {
+    "id": "8243808",
+    "name": "［寝間着］秦王政",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243808.webp"
+  },
+  {
+    "id": "8445183",
+    "name": "［掃除の日］李カク",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445183.webp"
+  },
+  {
+    "id": "8243781",
+    "name": "［満開の花火］海月",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243781.webp"
+  },
+  {
+    "id": "8445202",
+    "name": "［庭先の安らぎ］蒋欽",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445202.webp"
+  },
+  {
+    "id": "8441436",
+    "name": "スキピオ",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441436.webp"
+  },
+  {
+    "id": "8227427",
+    "name": "乙姫",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227427.webp"
+  },
+  {
+    "id": "8441529",
+    "name": "海月",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441529.webp"
+  },
+  {
+    "id": "8227415",
+    "name": "静御前",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227415.webp"
+  },
+  {
+    "id": "8452689",
+    "name": "望月千代女",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452689.webp"
+  },
+  {
+    "id": "8227408",
+    "name": "ニミュエ",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227408.webp"
+  },
+  {
+    "id": "8445215",
+    "name": "［夏の潮騒］李儒",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445215.webp"
+  },
+  {
+    "id": "8243786",
+    "name": "［西部の決闘］毛利元就",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243786.webp"
+  },
+  {
+    "id": "8227394",
+    "name": "ガラハッド",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227394.webp"
+  },
+  {
+    "id": "8445099",
+    "name": "［バイク少女］松永久秀",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445099.webp"
+  },
+  {
+    "id": "8470097",
+    "name": "［枕投げ特訓］黄月英",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470097.webp"
+  },
+  {
+    "id": "8445175",
+    "name": "［恍惚の美酒］徐盛",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445175.webp"
+  },
+  {
+    "id": "8445075",
+    "name": "［試着室］郭淮",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445075.webp"
+  },
+  {
+    "id": "8445195",
+    "name": "［夏の潮騒］曹洪",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445195.webp"
+  },
+  {
+    "id": "8227378",
+    "name": "巴御前",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227378.webp"
+  },
+  {
+    "id": "8452682",
+    "name": "劉曄",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452682.webp"
+  },
+  {
+    "id": "8227405",
+    "name": "ランスロット",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227405.webp"
+  },
+  {
+    "id": "8445163",
+    "name": "［夏の潮騒］劉封",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445163.webp"
+  },
+  {
+    "id": "8243792",
+    "name": "［カジノの饗宴］茨木童子",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243792.webp"
+  },
+  {
+    "id": "8227426",
+    "name": "商鞅",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227426.webp"
+  },
+  {
+    "id": "8243784",
+    "name": "［花札合縁］伯邑考",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243784.webp"
+  },
+  {
+    "id": "8243783",
+    "name": "［戦争の跡］源義経",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243783.webp"
+  },
+  {
+    "id": "8452680",
+    "name": "加藤嘉明",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452680.webp"
+  },
+  {
+    "id": "8227411",
+    "name": "俵藤太",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227411.webp"
+  },
+  {
+    "id": "8243779",
+    "name": "［ワルキューレ］廉頗",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243779.webp"
+  },
+  {
+    "id": "8441417",
+    "name": "石田三成",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441417.webp"
+  },
+  {
+    "id": "8243809",
+    "name": "［鏡の世界］卑弥呼",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243809.webp"
+  },
+  {
+    "id": "8227416",
+    "name": "塚原卜伝",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227416.webp"
+  },
+  {
+    "id": "8243848",
+    "name": "［雨の中で待つ］座敷童子",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243848.webp"
+  },
+  {
+    "id": "8452694",
+    "name": "高漸離",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452694.webp"
+  },
+  {
+    "id": "8227383",
+    "name": "天草四郎",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227383.webp"
+  },
+  {
+    "id": "8445303",
+    "name": "［寝間着］座敷童子",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445303.webp"
+  },
+  {
+    "id": "8243813",
+    "name": "［おはよう］虞姫",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243813.webp"
+  },
+  {
+    "id": "8445068",
+    "name": "［人気プリマ］黄天化",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445068.webp"
+  },
+  {
+    "id": "8227393",
+    "name": "トリスタン",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227393.webp"
+  },
+  {
+    "id": "8243803",
+    "name": "［木漏れ日］風魔小太郎",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243803.webp"
+  },
+  {
+    "id": "8452681",
+    "name": "千利休",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452681.webp"
+  },
+  {
+    "id": "8227391",
+    "name": "公輸盤",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227391.webp"
+  },
+  {
+    "id": "8243801",
+    "name": "［桃縁祭］離火",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243801.webp"
+  },
+  {
+    "id": "8227409",
+    "name": "欧冶子",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227409.webp"
+  },
+  {
+    "id": "8243810",
+    "name": "［琳琅商賈］趙公明",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243810.webp"
+  },
+  {
+    "id": "8441543",
+    "name": "離火",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441543.webp"
+  },
+  {
+    "id": "8243807",
+    "name": "［雛祭り］柳生宗矩",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243807.webp"
+  },
+  {
+    "id": "8452696",
+    "name": "台与",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452696.webp"
+  },
+  {
+    "id": "8227384",
+    "name": "狩野永徳",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227384.webp"
+  },
+  {
+    "id": "8243840",
+    "name": "［深夜の駅］荊軻",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243840.webp"
+  },
+  {
+    "id": "8445186",
+    "name": "［掃除の日］郭シ",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445186.webp"
+  },
+  {
+    "id": "8227377",
+    "name": "李広",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227377.webp"
+  },
+  {
+    "id": "8470205",
+    "name": "［着ぐるみ］蒋欽",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470205.webp"
+  },
+  {
+    "id": "8243790",
+    "name": "［西部の決闘］井伊直虎",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243790.webp"
+  },
+  {
+    "id": "8243849",
+    "name": "［甘い恋人］呂布",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243849.webp"
+  },
+  {
+    "id": "8243841",
+    "name": "［天籟］曹植",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243841.webp"
+  },
+  {
+    "id": "8452733",
+    "name": "郭淮",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452733.webp"
+  },
+  {
+    "id": "8227388",
+    "name": "源博雅",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227388.webp"
+  },
+  {
+    "id": "8445071",
+    "name": "［ただいま］石川五右衛門",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445071.webp"
+  },
+  {
+    "id": "8243800",
+    "name": "［ワルキューレ］蒙恬",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243800.webp"
+  },
+  {
+    "id": "8243798",
+    "name": "［花札合縁］水鏡",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243798.webp"
+  },
+  {
+    "id": "8470093",
+    "name": "［ただいま］徐栄",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470093.webp"
+  },
+  {
+    "id": "8227374",
+    "name": "養由基",
+    "rarity": "MR",
+    "job": "弓将",
+    "icon": "assets/characters/8227374.webp"
+  },
+  {
+    "id": "8243788",
+    "name": "［お正月］綺夢",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243788.webp"
+  },
+  {
+    "id": "8243780",
+    "name": "［牧神の午後へ］竹中半兵衛",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243780.webp"
+  },
+  {
+    "id": "8441553",
+    "name": "竹中半兵衛（弓将）",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441553.webp"
+  },
+  {
+    "id": "8243797",
+    "name": "［牧神の午後へ］司馬懿",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243797.webp"
+  },
+  {
+    "id": "8441558",
+    "name": "司馬懿（武将）",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441558.webp"
+  },
+  {
+    "id": "8243796",
+    "name": "［牧神の午後へ］劉邦",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243796.webp"
+  },
+  {
+    "id": "8441532",
+    "name": "劉邦（謀士）",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441532.webp"
+  },
+  {
+    "id": "8452715",
+    "name": "董奉",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452715.webp"
+  },
+  {
+    "id": "8227401",
+    "name": "恵比寿",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227401.webp"
+  },
+  {
+    "id": "8441550",
+    "name": "綺夢",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441550.webp"
+  },
+  {
+    "id": "8243861",
+    "name": "［ｸﾘｽﾏｽ賛歌］卞氏",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243861.webp"
+  },
+  {
+    "id": "8227380",
+    "name": "スパルタクス",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227380.webp"
+  },
+  {
+    "id": "8470206",
+    "name": "［バイク少女］曹洪",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470206.webp"
+  },
+  {
+    "id": "8243856",
+    "name": "［花札合縁］ホウ統",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243856.webp"
+  },
+  {
+    "id": "8243860",
+    "name": "［雪見温泉］関平",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243860.webp"
+  },
+  {
+    "id": "8572569",
+    "name": "伊籍",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572569.webp"
+  },
+  {
+    "id": "8227395",
+    "name": "楊セン",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227395.webp"
+  },
+  {
+    "id": "8445157",
+    "name": "［買い物デート］諸葛誕",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445157.webp"
+  },
+  {
+    "id": "8243795",
+    "name": "［メイドカフェ］蘆屋道満",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243795.webp"
+  },
+  {
+    "id": "8243782",
+    "name": "［健康志向］浅井長政",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243782.webp"
+  },
+  {
+    "id": "8572615",
+    "name": "鮑三娘(SSR)",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572615.webp"
+  },
+  {
+    "id": "8572614",
+    "name": "張星彩(SSR)",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572614.webp"
+  },
+  {
+    "id": "8572573",
+    "name": "黄月英(SSR)",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572573.webp"
+  },
+  {
+    "id": "8470235",
+    "name": "［人気プリマ］徐盛",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470235.webp"
+  },
+  {
+    "id": "8227412",
+    "name": "ハンニバル",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227412.webp"
+  },
+  {
+    "id": "8243812",
+    "name": "［ワルキューレ］李牧",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243812.webp"
+  },
+  {
+    "id": "8572610",
+    "name": "潘璋",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572610.webp"
+  },
+  {
+    "id": "8227406",
+    "name": "安倍晴明",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227406.webp"
+  },
+  {
+    "id": "8445176",
+    "name": "［妖しき魔女］祝融",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445176.webp"
+  },
+  {
+    "id": "8243857",
+    "name": "［メイドカフェ］大喬・小喬",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243857.webp"
+  },
+  {
+    "id": "8470251",
+    "name": "［深夜の食堂］甘寧",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470251.webp"
+  },
+  {
+    "id": "8243785",
+    "name": "［OL日記］韓信",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243785.webp"
+  },
+  {
+    "id": "8243806",
+    "name": "［ワルキューレ］王翦",
+    "rarity": "MRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8243806.webp"
+  },
+  {
+    "id": "8572613",
+    "name": "朱然",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572613.webp"
+  },
+  {
+    "id": "8227379",
+    "name": "アウグストゥス",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227379.webp"
+  },
+  {
+    "id": "8243858",
+    "name": "［空想図書館］李典",
+    "rarity": "MRアバター",
+    "job": "武将",
+    "icon": "assets/characters/8243858.webp"
+  },
+  {
+    "id": "8445150",
+    "name": "［交剣知愛］陳宮",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445150.webp"
+  },
+  {
+    "id": "8470101",
+    "name": "［深夜の食堂］孟達",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470101.webp"
+  },
+  {
+    "id": "8452679",
+    "name": "片倉小十郎",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452679.webp"
+  },
+  {
+    "id": "8441465",
+    "name": "大谷吉継",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441465.webp"
+  },
+  {
+    "id": "8572576",
+    "name": "許攸",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572576.webp"
+  },
+  {
+    "id": "8227402",
+    "name": "上泉信綱",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227402.webp"
+  },
+  {
+    "id": "8441464",
+    "name": "山中鹿之介",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441464.webp"
+  },
+  {
+    "id": "8445087",
+    "name": "［夏夜祭り］千輪",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445087.webp"
+  },
+  {
+    "id": "8445101",
+    "name": "［夏休み］献帝",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445101.webp"
+  },
+  {
+    "id": "8243776",
+    "name": "［夏夜祭り］かぐや姫",
+    "rarity": "MRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8243776.webp"
+  },
+  {
+    "id": "8452729",
+    "name": "千輪",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452729.webp"
+  },
+  {
+    "id": "8470258",
+    "name": "［買い物デート］馬謖",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470258.webp"
+  },
+  {
+    "id": "8445180",
+    "name": "［夏休み］潘鳳",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445180.webp"
+  },
+  {
+    "id": "8572455",
+    "name": "蒋欽",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572455.webp"
+  },
+  {
+    "id": "8227410",
+    "name": "ネロ",
+    "rarity": "MR",
+    "job": "謀士",
+    "icon": "assets/characters/8227410.webp"
+  },
+  {
+    "id": "8445147",
+    "name": "［雲煙繁華］董白",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445147.webp"
+  },
+  {
+    "id": "8470254",
+    "name": "［照映の姿］董白",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470254.webp"
+  },
+  {
+    "id": "8572458",
+    "name": "董白",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572458.webp"
+  },
+  {
+    "id": "8445109",
+    "name": "［夏休み］盧植",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445109.webp"
+  },
+  {
+    "id": "8445204",
+    "name": "［買い物デート］諸葛瑾",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445204.webp"
+  },
+  {
+    "id": "8445072",
+    "name": "［テルマエ］カッシウス",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445072.webp"
+  },
+  {
+    "id": "8452707",
+    "name": "カッシウス",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452707.webp"
+  },
+  {
+    "id": "8227376",
+    "name": "カエサル",
+    "rarity": "MR",
+    "job": "武将",
+    "icon": "assets/characters/8227376.webp"
+  },
+  {
+    "id": "8441440",
+    "name": "趙奢",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441440.webp"
+  },
+  {
+    "id": "8470090",
+    "name": "［文学少女］森蘭丸",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470090.webp"
+  },
+  {
+    "id": "8445201",
+    "name": "［寝起き］司馬懿",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445201.webp"
+  },
+  {
+    "id": "8572570",
+    "name": "徐栄",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572570.webp"
+  },
+  {
+    "id": "8441415",
+    "name": "楊端和",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441415.webp"
+  },
+  {
+    "id": "8445091",
+    "name": "［癒しの天使］張仲景",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445091.webp"
+  },
+  {
+    "id": "8445197",
+    "name": "［梅雨の候］糜夫人",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445197.webp"
+  },
+  {
+    "id": "8441552",
+    "name": "柳生宗矩",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441552.webp"
+  },
+  {
+    "id": "8470092",
+    "name": "［電車内の風景］歩隲",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470092.webp"
+  },
+  {
+    "id": "8441437",
+    "name": "九鬼嘉隆",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441437.webp"
+  },
+  {
+    "id": "8572608",
+    "name": "糜竺",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572608.webp"
+  },
+  {
+    "id": "8441467",
+    "name": "前田利家",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441467.webp"
+  },
+  {
+    "id": "8445148",
+    "name": "［お風呂遊び］辛憲英",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445148.webp"
+  },
+  {
+    "id": "8441434",
+    "name": "滝川一益",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441434.webp"
+  },
+  {
+    "id": "8452743",
+    "name": "曹純",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452743.webp"
+  },
+  {
+    "id": "8445205",
+    "name": "［電車内の風景］周泰",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445205.webp"
+  },
+  {
+    "id": "8470244",
+    "name": "［OL日記］李カク",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470244.webp"
+  },
+  {
+    "id": "8445070",
+    "name": "［お風呂遊び］劉表",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445070.webp"
+  },
+  {
+    "id": "8572611",
+    "name": "王異",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572611.webp"
+  },
+  {
+    "id": "8441527",
+    "name": "風魔小太郎",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441527.webp"
+  },
+  {
+    "id": "8452806",
+    "name": "座敷童子",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452806.webp"
+  },
+  {
+    "id": "8445154",
+    "name": "［寝起き］賈ク",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445154.webp"
+  },
+  {
+    "id": "8441423",
+    "name": "田単",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441423.webp"
+  },
+  {
+    "id": "8470197",
+    "name": "［OL日記］郭シ",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470197.webp"
+  },
+  {
+    "id": "8441433",
+    "name": "丹羽長秀",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441433.webp"
+  },
+  {
+    "id": "8445092",
+    "name": "［ｽｲｰﾂ王国］蕭何",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445092.webp"
+  },
+  {
+    "id": "8572609",
+    "name": "劉璋",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572609.webp"
+  },
+  {
+    "id": "8441537",
+    "name": "蘆屋道満",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441537.webp"
+  },
+  {
+    "id": "8445146",
+    "name": "［カンフー少女］曹真",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445146.webp"
+  },
+  {
+    "id": "8445095",
+    "name": "［桃返祭］魯班",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445095.webp"
+  },
+  {
+    "id": "8441428",
+    "name": "竹中半兵衛",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441428.webp"
+  },
+  {
+    "id": "8470099",
+    "name": "［少女の休日］楊修",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470099.webp"
+  },
+  {
+    "id": "8441469",
+    "name": "立花宗茂",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441469.webp"
+  },
+  {
+    "id": "8452756",
+    "name": "魯班",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452756.webp"
+  },
+  {
+    "id": "8445184",
+    "name": "［少女の休日］高順",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445184.webp"
+  },
+  {
+    "id": "8572612",
+    "name": "戯志才",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572612.webp"
+  },
+  {
+    "id": "8441424",
+    "name": "猿飛佐助",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441424.webp"
+  },
+  {
+    "id": "8445173",
+    "name": "［少女の休日］袁術",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445173.webp"
+  },
+  {
+    "id": "8445081",
+    "name": "［甘い恋人］寧々",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445081.webp"
+  },
+  {
+    "id": "8452737",
+    "name": "張仲景",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452737.webp"
+  },
+  {
+    "id": "8470200",
+    "name": "［少女の休日］孔融",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470200.webp"
+  },
+  {
+    "id": "8441402",
+    "name": "黒田官兵衛",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441402.webp"
+  },
+  {
+    "id": "8572578",
+    "name": "程遠志",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572578.webp"
+  },
+  {
+    "id": "8441538",
+    "name": "王貴人",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441538.webp"
+  },
+  {
+    "id": "8441439",
+    "name": "藤堂高虎",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441439.webp"
+  },
+  {
+    "id": "8452717",
+    "name": "張梁",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452717.webp"
+  },
+  {
+    "id": "8441445",
+    "name": "長宗我部元親",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441445.webp"
+  },
+  {
+    "id": "8470245",
+    "name": "［羽根突き］諸葛瑾",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470245.webp"
+  },
+  {
+    "id": "8441556",
+    "name": "井伊直虎",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441556.webp"
+  },
+  {
+    "id": "8572454",
+    "name": "徐盛",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572454.webp"
+  },
+  {
+    "id": "8441525",
+    "name": "源義経",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441525.webp"
+  },
+  {
+    "id": "8445145",
+    "name": "［お正月］王昭君",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445145.webp"
+  },
+  {
+    "id": "8441418",
+    "name": "佐々木小次郎",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441418.webp"
+  },
+  {
+    "id": "8445311",
+    "name": "［ｸﾘｽﾏｽ賛歌］馬超",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445311.webp"
+  },
+  {
+    "id": "8441435",
+    "name": "加藤清正",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441435.webp"
+  },
+  {
+    "id": "8470207",
+    "name": "［羽根突き］諸葛誕",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470207.webp"
+  },
+  {
+    "id": "8445151",
+    "name": "［ゆるい日常］馬雲リョク",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445151.webp"
+  },
+  {
+    "id": "8452801",
+    "name": "王昭君",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452801.webp"
+  },
+  {
+    "id": "8441458",
+    "name": "小松姫",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441458.webp"
+  },
+  {
+    "id": "8441546",
+    "name": "本多忠勝",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441546.webp"
+  },
+  {
+    "id": "8445076",
+    "name": "［寝起き］出雲阿国",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445076.webp"
+  },
+  {
+    "id": "8441473",
+    "name": "伊達政宗",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441473.webp"
+  },
+  {
+    "id": "8452741",
+    "name": "石川五右衛門",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452741.webp"
+  },
+  {
+    "id": "8445102",
+    "name": "［灯影夜色］馬騰",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445102.webp"
+  },
+  {
+    "id": "8470230",
+    "name": "［ｽｲｰﾂ王国］辛憲英",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470230.webp"
+  },
+  {
+    "id": "8445172",
+    "name": "［食欲の秋］許チョ",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445172.webp"
+  },
+  {
+    "id": "8572577",
+    "name": "孟達",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572577.webp"
+  },
+  {
+    "id": "8441425",
+    "name": "霧隠才蔵",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441425.webp"
+  },
+  {
+    "id": "8445106",
+    "name": "［妖しき魔女］土行孫",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445106.webp"
+  },
+  {
+    "id": "8441422",
+    "name": "小早川秀秋",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441422.webp"
+  },
+  {
+    "id": "8452732",
+    "name": "劉表",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452732.webp"
+  },
+  {
+    "id": "8441541",
+    "name": "雑賀孫市",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441541.webp"
+  },
+  {
+    "id": "8470199",
+    "name": "［食欲の秋］周泰",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470199.webp"
+  },
+  {
+    "id": "8441412",
+    "name": "濃姫",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441412.webp"
+  },
+  {
+    "id": "8445309",
+    "name": "［灯影夜色］李典",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445309.webp"
+  },
+  {
+    "id": "8572486",
+    "name": "郭シ",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572486.webp"
+  },
+  {
+    "id": "8445208",
+    "name": "［学園日常］華雄",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445208.webp"
+  },
+  {
+    "id": "8452718",
+    "name": "寧々",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452718.webp"
+  },
+  {
+    "id": "8441548",
+    "name": "ナタ",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441548.webp"
+  },
+  {
+    "id": "8445156",
+    "name": "［灯影夜色］張コウ",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445156.webp"
+  },
+  {
+    "id": "8470212",
+    "name": "［寝起き］潘鳳",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470212.webp"
+  },
+  {
+    "id": "8445073",
+    "name": "［灯影夜色］皇甫嵩",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445073.webp"
+  },
+  {
+    "id": "8572477",
+    "name": "李カク",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572477.webp"
+  },
+  {
+    "id": "8441438",
+    "name": "星熊童子",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441438.webp"
+  },
+  {
+    "id": "8445199",
+    "name": "［夏夜の怪談］沮授",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445199.webp"
+  },
+  {
+    "id": "8441447",
+    "name": "小野小町",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441447.webp"
+  },
+  {
+    "id": "8452708",
+    "name": "黄天化",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452708.webp"
+  },
+  {
+    "id": "8445088",
+    "name": "［夏夜の怪談］大嶽丸",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445088.webp"
+  },
+  {
+    "id": "8470225",
+    "name": "［水中漫歩］糜夫人",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470225.webp"
+  },
+  {
+    "id": "8445191",
+    "name": "［夏夜の怪談］田豊",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445191.webp"
+  },
+  {
+    "id": "8572574",
+    "name": "歩隲",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572574.webp"
+  },
+  {
+    "id": "8441455",
+    "name": "西施",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441455.webp"
+  },
+  {
+    "id": "8452711",
+    "name": "大嶽丸",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452711.webp"
+  },
+  {
+    "id": "8445210",
+    "name": "［水鉄砲遊び］法正",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445210.webp"
+  },
+  {
+    "id": "8452751",
+    "name": "茶々",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452751.webp"
+  },
+  {
+    "id": "8441449",
+    "name": "滝夜叉姫",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441449.webp"
+  },
+  {
+    "id": "8445093",
+    "name": "［夏の浜辺］北条氏康",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445093.webp"
+  },
+  {
+    "id": "8470234",
+    "name": "［夏夜の怪談］劉封",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470234.webp"
+  },
+  {
+    "id": "8441452",
+    "name": "坂田金時",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441452.webp"
+  },
+  {
+    "id": "8572480",
+    "name": "諸葛瑾",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572480.webp"
+  },
+  {
+    "id": "8441524",
+    "name": "最上義光",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441524.webp"
+  },
+  {
+    "id": "8441521",
+    "name": "お市の方",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441521.webp"
+  },
+  {
+    "id": "8452674",
+    "name": "柴田勝家",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452674.webp"
+  },
+  {
+    "id": "8445094",
+    "name": "［水鉄砲遊び］張宝",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445094.webp"
+  },
+  {
+    "id": "8441522",
+    "name": "伯邑考",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441522.webp"
+  },
+  {
+    "id": "8470252",
+    "name": "［夏の浜辺］賈ク",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470252.webp"
+  },
+  {
+    "id": "8445165",
+    "name": "［水中漫歩］鍾会",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445165.webp"
+  },
+  {
+    "id": "8572476",
+    "name": "諸葛誕",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572476.webp"
+  },
+  {
+    "id": "8441429",
+    "name": "島津義弘",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441429.webp"
+  },
+  {
+    "id": "8452754",
+    "name": "松永久秀",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452754.webp"
+  },
+  {
+    "id": "8441526",
+    "name": "毛利元就",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441526.webp"
+  },
+  {
+    "id": "8470241",
+    "name": "［中華街散歩］馬雲リョク",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470241.webp"
+  },
+  {
+    "id": "8441470",
+    "name": "明智光秀",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441470.webp"
+  },
+  {
+    "id": "8572505",
+    "name": "馬謖",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572505.webp"
+  },
+  {
+    "id": "8441557",
+    "name": "卑弥呼",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441557.webp"
+  },
+  {
+    "id": "8445214",
+    "name": "［野球少女］樊氏",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445214.webp"
+  },
+  {
+    "id": "8452710",
+    "name": "献帝",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452710.webp"
+  },
+  {
+    "id": "8445164",
+    "name": "［御神子］程イク",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445164.webp"
+  },
+  {
+    "id": "8470201",
+    "name": "［野球少女］曹真",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470201.webp"
+  },
+  {
+    "id": "8445198",
+    "name": "［夜桜水行］徐晃",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445198.webp"
+  },
+  {
+    "id": "8572487",
+    "name": "曹洪",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572487.webp"
+  },
+  {
+    "id": "8441555",
+    "name": "浅井長政",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441555.webp"
+  },
+  {
+    "id": "8445187",
+    "name": "［妖精の森］文鴦",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445187.webp"
+  },
+  {
+    "id": "8445185",
+    "name": "［籠の鳥］楊貴妃",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445185.webp"
+  },
+  {
+    "id": "8445090",
+    "name": "［暗夜のバラ］曹丕",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445090.webp"
+  },
+  {
+    "id": "8470250",
+    "name": "［御神子］李儒",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470250.webp"
+  },
+  {
+    "id": "8445179",
+    "name": "［レース少女］夏侯淵",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445179.webp"
+  },
+  {
+    "id": "8452810",
+    "name": "楊貴妃",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452810.webp"
+  },
+  {
+    "id": "8445096",
+    "name": "［雛祭り］武田信玄",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445096.webp"
+  },
+  {
+    "id": "8572575",
+    "name": "楊修",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572575.webp"
+  },
+  {
+    "id": "8441534",
+    "name": "茨木童子",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441534.webp"
+  },
+  {
+    "id": "8445171",
+    "name": "［野性ライブ］荀彧",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445171.webp"
+  },
+  {
+    "id": "8452750",
+    "name": "皇甫嵩",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452750.webp"
+  },
+  {
+    "id": "8445078",
+    "name": "［甘い恋人］伏皇后",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445078.webp"
+  },
+  {
+    "id": "8445177",
+    "name": "［星の魔法使い］周倉",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445177.webp"
+  },
+  {
+    "id": "8470095",
+    "name": "［野性ライブ］顔良・文醜",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470095.webp"
+  },
+  {
+    "id": "8572472",
+    "name": "潘鳳",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572472.webp"
+  },
+  {
+    "id": "8441407",
+    "name": "酒呑童子",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441407.webp"
+  },
+  {
+    "id": "8445116",
+    "name": "［野性ライブ］孫権",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445116.webp"
+  },
+  {
+    "id": "8441471",
+    "name": "清姫",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441471.webp"
+  },
+  {
+    "id": "8452722",
+    "name": "蕭何",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452722.webp"
+  },
+  {
+    "id": "8445103",
+    "name": "［ゆるい日常］劉禅",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445103.webp"
+  },
+  {
+    "id": "8470247",
+    "name": "［レース少女］高順",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470247.webp"
+  },
+  {
+    "id": "8445190",
+    "name": "［ゆるい日常］馬岱",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445190.webp"
+  },
+  {
+    "id": "8572449",
+    "name": "孔融",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572449.webp"
+  },
+  {
+    "id": "8445067",
+    "name": "［お正月］源頼光",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445067.webp"
+  },
+  {
+    "id": "8441539",
+    "name": "趙公明",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441539.webp"
+  },
+  {
+    "id": "8445149",
+    "name": "［ｸﾘｽﾏｽ賛歌］馬良",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445149.webp"
+  },
+  {
+    "id": "8470120",
+    "name": "［夜桜水行］馬超",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470120.webp"
+  },
+  {
+    "id": "8572598",
+    "name": "馬超（弓将）",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572598.webp"
+  },
+  {
+    "id": "8470216",
+    "name": "［温泉上がり］沮授",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470216.webp"
+  },
+  {
+    "id": "8445200",
+    "name": "［執事喫茶］上杉謙信",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445200.webp"
+  },
+  {
+    "id": "8452735",
+    "name": "盧植",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452735.webp"
+  },
+  {
+    "id": "8445152",
+    "name": "［温泉上がり］荀攸",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445152.webp"
+  },
+  {
+    "id": "8452738",
+    "name": "源頼光",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452738.webp"
+  },
+  {
+    "id": "8572508",
+    "name": "馬雲リョク",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572508.webp"
+  },
+  {
+    "id": "8441530",
+    "name": "太公望",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441530.webp"
+  },
+  {
+    "id": "8445155",
+    "name": "［温泉上がり］孫堅",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445155.webp"
+  },
+  {
+    "id": "8452749",
+    "name": "土行孫",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452749.webp"
+  },
+  {
+    "id": "8441431",
+    "name": "胡喜媚",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441431.webp"
+  },
+  {
+    "id": "8445188",
+    "name": "［舞踏会の夜］郭嘉",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445188.webp"
+  },
+  {
+    "id": "8470218",
+    "name": "［温泉上がり］陳宮",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470218.webp"
+  },
+  {
+    "id": "8441420",
+    "name": "呉夫人",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441420.webp"
+  },
+  {
+    "id": "8572496",
+    "name": "劉封",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572496.webp"
+  },
+  {
+    "id": "8445100",
+    "name": "［妖しき魔女］曹彰",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445100.webp"
+  },
+  {
+    "id": "8445194",
+    "name": "［舞踏会の夜］周瑜",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445194.webp"
+  },
+  {
+    "id": "8445305",
+    "name": "［寝間着］関平",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445305.webp"
+  },
+  {
+    "id": "8445211",
+    "name": "［暗夜のバラ］魏延",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445211.webp"
+  },
+  {
+    "id": "8572495",
+    "name": "曹真",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572495.webp"
+  },
+  {
+    "id": "8470221",
+    "name": "［寝間着］程イク",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470221.webp"
+  },
+  {
+    "id": "8445212",
+    "name": "［舞踏会の夜］トウ艾",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445212.webp"
+  },
+  {
+    "id": "8441456",
+    "name": "雷震子",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441456.webp"
+  },
+  {
+    "id": "8572572",
+    "name": "森蘭丸",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572572.webp"
+  },
+  {
+    "id": "8452725",
+    "name": "張宝",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452725.webp"
+  },
+  {
+    "id": "8441414",
+    "name": "ホウ涓",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441414.webp"
+  },
+  {
+    "id": "8445203",
+    "name": "［食欲の秋］典韋",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445203.webp"
+  },
+  {
+    "id": "8470237",
+    "name": "［食欲の秋］周倉",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470237.webp"
+  },
+  {
+    "id": "8445306",
+    "name": "［水鉄砲遊び］程普",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445306.webp"
+  },
+  {
+    "id": "8572500",
+    "name": "辛憲英",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572500.webp"
+  },
+  {
+    "id": "8441477",
+    "name": "牛若丸",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441477.webp"
+  },
+  {
+    "id": "8445098",
+    "name": "［夏夜祭り］左慈",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445098.webp"
+  },
+  {
+    "id": "8445193",
+    "name": "［弓道部］韓当",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445193.webp"
+  },
+  {
+    "id": "8441462",
+    "name": "玉藻前",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441462.webp"
+  },
+  {
+    "id": "8470231",
+    "name": "［夏の浜辺］田豊",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470231.webp"
+  },
+  {
+    "id": "8445085",
+    "name": "［夏の浜辺］直江兼続",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445085.webp"
+  },
+  {
+    "id": "8572462",
+    "name": "糜夫人",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572462.webp"
+  },
+  {
+    "id": "8441547",
+    "name": "韓信",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441547.webp"
+  },
+  {
+    "id": "8445213",
+    "name": "［夏夜祭り］張遼",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445213.webp"
+  },
+  {
+    "id": "8445097",
+    "name": "［夏の浜辺］公孫サン",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445097.webp"
+  },
+  {
+    "id": "8470246",
+    "name": "［夏の浜辺］袁術",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470246.webp"
+  },
+  {
+    "id": "8441476",
+    "name": "范増",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441476.webp"
+  },
+  {
+    "id": "8445159",
+    "name": "［夏の浜辺］夏侯覇",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445159.webp"
+  },
+  {
+    "id": "8572509",
+    "name": "李儒",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572509.webp"
+  },
+  {
+    "id": "8441466",
+    "name": "徳川家康",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441466.webp"
+  },
+  {
+    "id": "8445178",
+    "name": "［梅雨の候］楽進",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445178.webp"
+  },
+  {
+    "id": "8445174",
+    "name": "［舞踏会の夜］荊軻",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445174.webp"
+  },
+  {
+    "id": "8470239",
+    "name": "［妖精の森］馬良",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470239.webp"
+  },
+  {
+    "id": "8445312",
+    "name": "［梅雨の候］蔡文姫",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445312.webp"
+  },
+  {
+    "id": "8572503",
+    "name": "沮授",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572503.webp"
+  },
+  {
+    "id": "8441432",
+    "name": "李信",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441432.webp"
+  },
+  {
+    "id": "8445310",
+    "name": "［妖精の森］大喬・小喬",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445310.webp"
+  },
+  {
+    "id": "8470215",
+    "name": "［活力テニス］華雄",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470215.webp"
+  },
+  {
+    "id": "8445166",
+    "name": "［弓道部］丁奉",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445166.webp"
+  },
+  {
+    "id": "8441453",
+    "name": "王賁",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441453.webp"
+  },
+  {
+    "id": "8572499",
+    "name": "陳宮",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572499.webp"
+  },
+  {
+    "id": "8445107",
+    "name": "［執事喫茶］前田慶次",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445107.webp"
+  },
+  {
+    "id": "8441421",
+    "name": "豊臣秀吉",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441421.webp"
+  },
+  {
+    "id": "8445181",
+    "name": "［花見旅行］貂蝉",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445181.webp"
+  },
+  {
+    "id": "8445209",
+    "name": "［活力テニス］曹仁",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445209.webp"
+  },
+  {
+    "id": "8470233",
+    "name": "［活力テニス］馬岱",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470233.webp"
+  },
+  {
+    "id": "8445153",
+    "name": "［花見旅行］ホウ徳",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445153.webp"
+  },
+  {
+    "id": "8445167",
+    "name": "［花咲の舞］曹植",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445167.webp"
+  },
+  {
+    "id": "8572453",
+    "name": "高順",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572453.webp"
+  },
+  {
+    "id": "8441444",
+    "name": "楽毅",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441444.webp"
+  },
+  {
+    "id": "8582162",
+    "name": "［歓楽学園］黄月英",
+    "rarity": "SSRアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8582162.webp"
+  },
+  {
+    "id": "8445111",
+    "name": "［歓楽学園］孔明",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445111.webp"
+  },
+  {
+    "id": "8470224",
+    "name": "［ｽｲｰﾂ王国］祝融",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470224.webp"
+  },
+  {
+    "id": "8441454",
+    "name": "嫦娥",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441454.webp"
+  },
+  {
+    "id": "8470259",
+    "name": "［ｽｲｰﾂ王国］荀攸",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470259.webp"
+  },
+  {
+    "id": "8572460",
+    "name": "田豊",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572460.webp"
+  },
+  {
+    "id": "8445080",
+    "name": "［雛祭り］真田幸村",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445080.webp"
+  },
+  {
+    "id": "8445112",
+    "name": "［花咲の舞］司馬師",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445112.webp"
+  },
+  {
+    "id": "8445304",
+    "name": "［中華街散歩］ホウ統",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445304.webp"
+  },
+  {
+    "id": "8445162",
+    "name": "［甘い恋人］妲己",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445162.webp"
+  },
+  {
+    "id": "8441419",
+    "name": "衛青",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441419.webp"
+  },
+  {
+    "id": "8572478",
+    "name": "周倉",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572478.webp"
+  },
+  {
+    "id": "8441410",
+    "name": "徐福",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441410.webp"
+  },
+  {
+    "id": "8445182",
+    "name": "［中華街散歩］于禁",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445182.webp"
+  },
+  {
+    "id": "8470121",
+    "name": "［雪遊び］関平",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470121.webp"
+  },
+  {
+    "id": "8445084",
+    "name": "［ｽｲｰﾂ王国］孟獲",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445084.webp"
+  },
+  {
+    "id": "8452724",
+    "name": "馬騰",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452724.webp"
+  },
+  {
+    "id": "8441406",
+    "name": "雪女",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441406.webp"
+  },
+  {
+    "id": "8470119",
+    "name": "［ﾛﾏﾝ協奏曲］李典",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470119.webp"
+  },
+  {
+    "id": "8445170",
+    "name": "［神様ﾛﾏﾝｽ］孫策",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445170.webp"
+  },
+  {
+    "id": "8572490",
+    "name": "程イク",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572490.webp"
+  },
+  {
+    "id": "8441549",
+    "name": "織田信長",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441549.webp"
+  },
+  {
+    "id": "8445069",
+    "name": "［お正月］張角",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445069.webp"
+  },
+  {
+    "id": "8445108",
+    "name": "［ｸﾘｽﾏｽ賛歌］董卓",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445108.webp"
+  },
+  {
+    "id": "8470203",
+    "name": "［雪遊び］法正",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470203.webp"
+  },
+  {
+    "id": "8441451",
+    "name": "張良",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441451.webp"
+  },
+  {
+    "id": "8452755",
+    "name": "曹彰",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452755.webp"
+  },
+  {
+    "id": "8445307",
+    "name": "［寝間着］陸遜",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445307.webp"
+  },
+  {
+    "id": "8470238",
+    "name": "［ﾛﾏﾝ協奏曲］夏侯覇",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470238.webp"
+  },
+  {
+    "id": "8572467",
+    "name": "馬良",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572467.webp"
+  },
+  {
+    "id": "8441542",
+    "name": "蒙恬",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441542.webp"
+  },
+  {
+    "id": "8445114",
+    "name": "［ﾛﾏﾝ協奏曲］司馬昭",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445114.webp"
+  },
+  {
+    "id": "8470228",
+    "name": "［温泉の戯れ］張コウ",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470228.webp"
+  },
+  {
+    "id": "8441411",
+    "name": "服部半蔵",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441411.webp"
+  },
+  {
+    "id": "8452719",
+    "name": "公孫サン",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452719.webp"
+  },
+  {
+    "id": "8441536",
+    "name": "水鏡",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441536.webp"
+  },
+  {
+    "id": "8470202",
+    "name": "［温泉の戯れ］文鴦",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470202.webp"
+  },
+  {
+    "id": "8572466",
+    "name": "袁術",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572466.webp"
+  },
+  {
+    "id": "8445161",
+    "name": "［温泉の戯れ］呂布",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445161.webp"
+  },
+  {
+    "id": "8470253",
+    "name": "［妖しき魔女］孫堅",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470253.webp"
+  },
+  {
+    "id": "8470214",
+    "name": "［味覚狩り］樊氏",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470214.webp"
+  },
+  {
+    "id": "8445308",
+    "name": "［味覚狩り］卞氏",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445308.webp"
+  },
+  {
+    "id": "8452713",
+    "name": "伏皇后",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452713.webp"
+  },
+  {
+    "id": "8441468",
+    "name": "宮本武蔵",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441468.webp"
+  },
+  {
+    "id": "8445079",
+    "name": "［体育祭］袁紹",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445079.webp"
+  },
+  {
+    "id": "8470242",
+    "name": "［味覚狩り］徐庶",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470242.webp"
+  },
+  {
+    "id": "8572469",
+    "name": "華雄",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572469.webp"
+  },
+  {
+    "id": "8441478",
+    "name": "劉邦",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441478.webp"
+  },
+  {
+    "id": "8445192",
+    "name": "［夏夜祭り］姜維",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445192.webp"
+  },
+  {
+    "id": "8470256",
+    "name": "［体育祭］許チョ",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470256.webp"
+  },
+  {
+    "id": "8452804",
+    "name": "荊軻",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452804.webp"
+  },
+  {
+    "id": "8445086",
+    "name": "［夏夜祭り］曹操",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445086.webp"
+  },
+  {
+    "id": "8470219",
+    "name": "［体育祭］魏延",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470219.webp"
+  },
+  {
+    "id": "8572493",
+    "name": "馬岱",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572493.webp"
+  },
+  {
+    "id": "8445206",
+    "name": "［恋のメイド］劉備",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445206.webp"
+  },
+  {
+    "id": "8470208",
+    "name": "［寝間着］典韋",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470208.webp"
+  },
+  {
+    "id": "8452721",
+    "name": "北条氏康",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452721.webp"
+  },
+  {
+    "id": "8441544",
+    "name": "かぐや姫",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441544.webp"
+  },
+  {
+    "id": "8470227",
+    "name": "［寝間着］韓当",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470227.webp"
+  },
+  {
+    "id": "8445169",
+    "name": "［遊園地デート］馬超",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445169.webp"
+  },
+  {
+    "id": "8572473",
+    "name": "荀攸",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572473.webp"
+  },
+  {
+    "id": "8452748",
+    "name": "出雲阿国",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452748.webp"
+  },
+  {
+    "id": "8445104",
+    "name": "［情熱ビーチ］張飛",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445104.webp"
+  },
+  {
+    "id": "8470217",
+    "name": "［寝間着］荀彧",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470217.webp"
+  },
+  {
+    "id": "8441540",
+    "name": "廉頗",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441540.webp"
+  },
+  {
+    "id": "8452752",
+    "name": "直江兼続",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452752.webp"
+  },
+  {
+    "id": "8445113",
+    "name": "［ｻｯｶｰ美少女］今川義元",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445113.webp"
+  },
+  {
+    "id": "8470213",
+    "name": "［情熱ビーチ］張遼",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470213.webp"
+  },
+  {
+    "id": "8572579",
+    "name": "顔良・文醜",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572579.webp"
+  },
+  {
+    "id": "8441551",
+    "name": "李牧",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441551.webp"
+  },
+  {
+    "id": "8470124",
+    "name": "［ｻｯｶｰ美少女］程普",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470124.webp"
+  },
+  {
+    "id": "8582161",
+    "name": "［神様ﾛﾏﾝｽ］孫尚香",
+    "rarity": "SSRアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8582161.webp"
+  },
+  {
+    "id": "8445196",
+    "name": "［神様ﾛﾏﾝｽ］歩練師",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445196.webp"
+  },
+  {
+    "id": "8470226",
+    "name": "［情熱ビーチ］トウ艾",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470226.webp"
+  },
+  {
+    "id": "8572601",
+    "name": "関平",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572601.webp"
+  },
+  {
+    "id": "8470211",
+    "name": "［歓楽学園］于禁",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470211.webp"
+  },
+  {
+    "id": "8452720",
+    "name": "前田慶次",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452720.webp"
+  },
+  {
+    "id": "8470260",
+    "name": "［歓楽学園］丁奉",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470260.webp"
+  },
+  {
+    "id": "8445105",
+    "name": "［正義の裁き］関羽",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445105.webp"
+  },
+  {
+    "id": "8441531",
+    "name": "秦王政",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441531.webp"
+  },
+  {
+    "id": "8470198",
+    "name": "［遊園地デート］楽進",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470198.webp"
+  },
+  {
+    "id": "8452712",
+    "name": "司馬昭",
+    "rarity": "UR",
+    "job": "弓将",
+    "icon": "assets/characters/8452712.webp"
+  },
+  {
+    "id": "8445077",
+    "name": "［癒しの天使］華佗",
+    "rarity": "UR閃アバター",
+    "job": "謀士",
+    "icon": "assets/characters/8445077.webp"
+  },
+  {
+    "id": "8452726",
+    "name": "曹丕",
+    "rarity": "UR",
+    "job": "武将",
+    "icon": "assets/characters/8452726.webp"
+  },
+  {
+    "id": "8441545",
+    "name": "王翦",
+    "rarity": "UR閃",
+    "job": "弓将",
+    "icon": "assets/characters/8441545.webp"
+  },
+  {
+    "id": "8445207",
+    "name": "［歓楽学園］黄忠",
+    "rarity": "UR閃アバター",
+    "job": "弓将",
+    "icon": "assets/characters/8445207.webp"
+  },
+  {
+    "id": "8452807",
+    "name": "妲己",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452807.webp"
+  },
+  {
+    "id": "8470209",
+    "name": "［花咲の舞］鍾会",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470209.webp"
+  },
+  {
+    "id": "8445217",
+    "name": "［恋のメイド］趙雲",
+    "rarity": "UR閃アバター",
+    "job": "武将",
+    "icon": "assets/characters/8445217.webp"
+  },
+  {
+    "id": "8470116",
+    "name": "［花咲の舞］ホウ統",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470116.webp"
+  },
+  {
+    "id": "8572481",
+    "name": "文鴦",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572481.webp"
+  },
+  {
+    "id": "8441404",
+    "name": "項羽",
+    "rarity": "UR閃",
+    "job": "武将",
+    "icon": "assets/characters/8441404.webp"
+  },
+  {
+    "id": "8470229",
+    "name": "［正義の裁き］周瑜",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470229.webp"
+  },
+  {
+    "id": "8470094",
+    "name": "［正義の裁き］夏侯惇",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470094.webp"
+  },
+  {
+    "id": "8470220",
+    "name": "［遊園地デート］徐晃",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470220.webp"
+  },
+  {
+    "id": "8470257",
+    "name": "［甘い恋人］貂蝉",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470257.webp"
+  },
+  {
+    "id": "8470204",
+    "name": "［遊園地デート］曹仁",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470204.webp"
+  },
+  {
+    "id": "8470249",
+    "name": "［煌めき歌姫］歩練師",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470249.webp"
+  },
+  {
+    "id": "8470232",
+    "name": "［煌めき歌姫］孫策",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470232.webp"
+  },
+  {
+    "id": "8470122",
+    "name": "［お正月］蔡文姫",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470122.webp"
+  },
+  {
+    "id": "8470117",
+    "name": "［ｸﾘｽﾏｽ賛歌］大喬・小喬",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470117.webp"
+  },
+  {
+    "id": "8470248",
+    "name": "［冬の恋唄］郭嘉",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470248.webp"
+  },
+  {
+    "id": "8470118",
+    "name": "［冬の恋唄］卞氏",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470118.webp"
+  },
+  {
+    "id": "8470100",
+    "name": "［煌めき歌姫］太史慈",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470100.webp"
+  },
+  {
+    "id": "8470255",
+    "name": "［神様ﾛﾏﾝｽ］夏侯淵",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470255.webp"
+  },
+  {
+    "id": "8470222",
+    "name": "［神様ﾛﾏﾝｽ］ホウ徳",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470222.webp"
+  },
+  {
+    "id": "8470243",
+    "name": "［妖しき魔女］司馬懿",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470243.webp"
+  },
+  {
+    "id": "8470125",
+    "name": "［温泉の戯れ］陸遜",
+    "rarity": "URアバター",
+    "job": "謀士",
+    "icon": "assets/characters/8470125.webp"
+  },
+  {
+    "id": "8470240",
+    "name": "［温泉の戯れ］姜維",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470240.webp"
+  },
+  {
+    "id": "8470223",
+    "name": "［恋のメイド］馬超",
+    "rarity": "URアバター",
+    "job": "武将",
+    "icon": "assets/characters/8470223.webp"
+  },
+  {
+    "id": "8470236",
+    "name": "［恋のメイド］黄忠",
+    "rarity": "URアバター",
+    "job": "弓将",
+    "icon": "assets/characters/8470236.webp"
+  },
+  {
+    "id": "8582180",
+    "name": "張春華",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582180.webp"
+  },
+  {
+    "id": "8452802",
+    "name": "曹植",
+    "rarity": "UR",
+    "job": "謀士",
+    "icon": "assets/characters/8452802.webp"
+  },
+  {
+    "id": "8441523",
+    "name": "虞姫",
+    "rarity": "UR閃",
+    "job": "謀士",
+    "icon": "assets/characters/8441523.webp"
+  },
+  {
+    "id": "8582156",
+    "name": "張星彩",
+    "rarity": "R",
+    "job": "武将",
+    "icon": "assets/characters/8582156.webp"
+  },
+  {
+    "id": "8582157",
+    "name": "黄月英",
+    "rarity": "R",
+    "job": "謀士",
+    "icon": "assets/characters/8582157.webp"
+  },
+  {
+    "id": "8582185",
+    "name": "呂玲綺",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582185.webp"
+  },
+  {
+    "id": "8582182",
+    "name": "呂蒙",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582182.webp"
+  },
+  {
+    "id": "8582179",
+    "name": "凌統",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582179.webp"
+  },
+  {
+    "id": "8582177",
+    "name": "黄蓋",
+    "rarity": "SR",
+    "job": "武将",
+    "icon": "assets/characters/8582177.webp"
+  },
+  {
+    "id": "8582174",
+    "name": "王元姫",
+    "rarity": "SR",
+    "job": "謀士",
+    "icon": "assets/characters/8582174.webp"
+  },
+  {
+    "id": "8582175",
+    "name": "関銀屏",
+    "rarity": "SR",
+    "job": "武将",
+    "icon": "assets/characters/8582175.webp"
+  },
+  {
+    "id": "8582181",
+    "name": "甘氏",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582181.webp"
+  },
+  {
+    "id": "8582176",
+    "name": "魯粛",
+    "rarity": "SR",
+    "job": "謀士",
+    "icon": "assets/characters/8582176.webp"
+  },
+  {
+    "id": "8582178",
+    "name": "鮑三娘",
+    "rarity": "SR",
+    "job": "武将",
+    "icon": "assets/characters/8582178.webp"
+  },
+  {
+    "id": "8582183",
+    "name": "甄姫",
+    "rarity": "SR",
+    "job": "謀士",
+    "icon": "assets/characters/8582183.webp"
+  },
+  {
+    "id": "8582184",
+    "name": "孫尚香",
+    "rarity": "SR",
+    "job": "弓将",
+    "icon": "assets/characters/8582184.webp"
+  },
+  {
+    "id": "8572491",
+    "name": "夏侯覇",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572491.webp"
+  },
+  {
+    "id": "8572599",
+    "name": "李典",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572599.webp"
+  },
+  {
+    "id": "8572468",
+    "name": "法正",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572468.webp"
+  },
+  {
+    "id": "8572474",
+    "name": "徐庶",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572474.webp"
+  },
+  {
+    "id": "8572483",
+    "name": "韓当",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572483.webp"
+  },
+  {
+    "id": "8572501",
+    "name": "丁奉",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572501.webp"
+  },
+  {
+    "id": "8572595",
+    "name": "程普",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572595.webp"
+  },
+  {
+    "id": "8572452",
+    "name": "荀彧",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572452.webp"
+  },
+  {
+    "id": "8572488",
+    "name": "鍾会",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572488.webp"
+  },
+  {
+    "id": "8572484",
+    "name": "魏延",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572484.webp"
+  },
+  {
+    "id": "8572485",
+    "name": "典韋",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572485.webp"
+  },
+  {
+    "id": "8572475",
+    "name": "孫堅",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572475.webp"
+  },
+  {
+    "id": "8572489",
+    "name": "曹仁",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572489.webp"
+  },
+  {
+    "id": "8572451",
+    "name": "徐晃",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572451.webp"
+  },
+  {
+    "id": "8572482",
+    "name": "于禁",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572482.webp"
+  },
+  {
+    "id": "8572461",
+    "name": "楽進",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572461.webp"
+  },
+  {
+    "id": "8572456",
+    "name": "張遼",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572456.webp"
+  },
+  {
+    "id": "8572450",
+    "name": "トウ艾",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572450.webp"
+  },
+  {
+    "id": "8572492",
+    "name": "周泰",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572492.webp"
+  },
+  {
+    "id": "8572470",
+    "name": "周瑜",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572470.webp"
+  },
+  {
+    "id": "8572596",
+    "name": "ホウ統",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572596.webp"
+  },
+  {
+    "id": "8572504",
+    "name": "張コウ",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572504.webp"
+  },
+  {
+    "id": "8572463",
+    "name": "姜維",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572463.webp"
+  },
+  {
+    "id": "8572507",
+    "name": "許チョ",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572507.webp"
+  },
+  {
+    "id": "8572593",
+    "name": "陸遜",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572593.webp"
+  },
+  {
+    "id": "8572506",
+    "name": "甘寧",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572506.webp"
+  },
+  {
+    "id": "8572457",
+    "name": "夏侯淵",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572457.webp"
+  },
+  {
+    "id": "8572459",
+    "name": "賈ク",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572459.webp"
+  },
+  {
+    "id": "8572502",
+    "name": "歩練師",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572502.webp"
+  },
+  {
+    "id": "8572498",
+    "name": "司馬懿",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572498.webp"
+  },
+  {
+    "id": "8572497",
+    "name": "孫策",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572497.webp"
+  },
+  {
+    "id": "8572510",
+    "name": "郭嘉",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572510.webp"
+  },
+  {
+    "id": "8572471",
+    "name": "樊氏",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572471.webp"
+  },
+  {
+    "id": "8572464",
+    "name": "祝融",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572464.webp"
+  },
+  {
+    "id": "8572600",
+    "name": "卞氏",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572600.webp"
+  },
+  {
+    "id": "8572479",
+    "name": "ホウ徳",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572479.webp"
+  },
+  {
+    "id": "8572597",
+    "name": "蔡文姫",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572597.webp"
+  },
+  {
+    "id": "8572465",
+    "name": "馬超",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572465.webp"
+  },
+  {
+    "id": "8572494",
+    "name": "貂蝉",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572494.webp"
+  },
+  {
+    "id": "8572594",
+    "name": "大喬・小喬",
+    "rarity": "SSR",
+    "job": "謀士",
+    "icon": "assets/characters/8572594.webp"
+  },
+  {
+    "id": "8572511",
+    "name": "黄忠",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572511.webp"
+  },
+  {
+    "id": "8572571",
+    "name": "夏侯惇",
+    "rarity": "SSR",
+    "job": "武将",
+    "icon": "assets/characters/8572571.webp"
+  },
+  {
+    "id": "8572580",
+    "name": "太史慈",
+    "rarity": "SSR",
+    "job": "弓将",
+    "icon": "assets/characters/8572580.webp"
+  }
+]

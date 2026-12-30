@@ -1,0 +1,365 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>放置めくり｜放置少女 × 百人一首 坊主めくり</title>
+    <meta
+      name="description"
+      content="放置少女の副将786キャラ（コラボ除く）を対戦相手に選べる百人一首・坊主めくりゲーム「放置めくり」。姫で場札を総取り、坊主で全没収、蝉丸の全員没収ルールや「放置オート」も搭載！"
+    />
+    <meta name="theme-color" content="#132B20" />
+    <link
+      rel="icon"
+      type="image/svg+xml"
+      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect x='4' y='4' width='56' height='56' rx='10' fill='%23B8322E'/%3E%3Crect x='9' y='9' width='46' height='46' rx='6' fill='none' stroke='%23F7DF9B' stroke-width='2.5'/%3E%3Ctext x='32' y='44' text-anchor='middle' font-family='serif' font-size='32' font-weight='700' fill='%23FFFDF6'%3E%E7%99%BE%3C/text%3E%3C/svg%3E"
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700&family=Shippori+Mincho:wght@500;700;800&family=Yuji+Syuku&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <!-- Header -->
+      <header class="top-header">
+        <div class="brand">
+          <div class="brand-seal" aria-hidden="true">百</div>
+          <div class="brand-text">
+            <h1>放置めくり</h1>
+            <p id="header-subtitle">放置少女 × 小倉百人一首 坊主めくり（コラボ除く全786副将）</p>
+          </div>
+        </div>
+
+        <nav class="header-actions" aria-label="メニュー">
+          <button type="button" id="btn-open-encyclopedia" class="btn-ghost">
+            副将図鑑
+          </button>
+          <button type="button" id="btn-open-rules" class="btn-ghost">
+            ルール・百人一首
+          </button>
+          <button
+            type="button"
+            id="btn-toggle-sound"
+            class="btn-ghost"
+            aria-pressed="true"
+            title="効果音のON/OFF"
+          >
+            音 ON
+          </button>
+        </nav>
+      </header>
+
+      <!-- Main Area -->
+      <main class="main-container">
+        <!-- Loading State -->
+        <section id="loading-view" class="panel loading-panel" aria-live="polite">
+          <div class="loading-spinner" aria-hidden="true"></div>
+          <p>副将データと百人一首を読み込んでいます…</p>
+        </section>
+
+        <!-- Lobby View -->
+        <section id="lobby-view" class="lobby-grid hidden" aria-label="対局準備">
+          <!-- Opponent Setup -->
+          <div class="panel lobby-opponents-panel">
+            <div class="panel-head">
+              <div>
+                <h2>対戦相手を選ぶ</h2>
+                <p id="lobby-opponents-sub" class="panel-sub">枠をタップすると全786キャラ（コラボ除く）から指名できます</p>
+              </div>
+              <div class="segmented" role="group" aria-label="対戦人数">
+                <button type="button" class="seg-btn" data-player-count="2">2人</button>
+                <button type="button" class="seg-btn" data-player-count="3">3人</button>
+                <button type="button" class="seg-btn active" data-player-count="4">4人</button>
+              </div>
+            </div>
+
+            <div id="opponent-slots" class="opponent-slots"></div>
+
+            <div class="quick-picks">
+              <span class="quick-label">おまかせ編成：</span>
+              <button type="button" id="btn-random-all" class="btn-chip">全786キャラから</button>
+              <button type="button" id="btn-random-top" class="btn-chip">EX / MR聖から</button>
+              <button type="button" id="btn-random-ur" class="btn-chip">UR閃から</button>
+            </div>
+          </div>
+
+          <!-- Player Profile & Rules -->
+          <div class="panel lobby-config-panel">
+            <h2>あなたの設定 &amp; ルール</h2>
+
+            <div class="player-setup-box">
+              <button
+                type="button"
+                id="btn-pick-player-icon"
+                class="player-icon-pick"
+                title="あなたのアイコンを選ぶ"
+              >
+                <div id="player-icon-preview" class="icon-frame rarity-default"></div>
+                <span class="pick-hint">変更</span>
+              </button>
+              <div class="player-name-field">
+                <label for="player-name-input">主将名</label>
+                <input
+                  id="player-name-input"
+                  type="text"
+                  maxlength="16"
+                  value="主将"
+                  placeholder="名前を入力"
+                />
+              </div>
+            </div>
+
+            <div class="rules-list">
+              <label class="rule-toggle">
+                <input type="checkbox" id="rule-semimaru" checked />
+                <span>
+                  <strong>蝉丸ルール</strong>
+                  <small>10番・蝉丸で全員の手札を場に没収</small>
+                </span>
+              </label>
+
+              <label class="rule-toggle">
+                <input type="checkbox" id="rule-hime-extra" />
+                <span>
+                  <strong>姫でもう1枚</strong>
+                  <small>姫を引いて場札を取ったら続けてめくれる</small>
+                </span>
+              </label>
+
+              <label class="rule-toggle">
+                <input type="checkbox" id="rule-emperor-extra" />
+                <span>
+                  <strong>帝（天皇）でもう1枚</strong>
+                  <small>天智天皇など男性の天皇・上皇でもう1枚</small>
+                </span>
+              </label>
+            </div>
+
+            <div class="speed-row">
+              <span class="speed-label">進行スピード</span>
+              <div class="segmented" role="group" aria-label="進行スピード">
+                <button type="button" class="seg-btn active" data-speed="normal">ふつう</button>
+                <button type="button" class="seg-btn" data-speed="fast">はやい</button>
+                <button type="button" class="seg-btn" data-speed="turbo">爆速</button>
+              </div>
+            </div>
+
+            <button type="button" id="btn-start-game" class="btn-primary btn-start">
+              対局開始（百人一首 100枚）
+            </button>
+
+            <p class="copyright-note">
+              小倉百人一首の和歌（原文）は保護期間満了のパブリックドメインです。札のイラストは当アプリ独自のSVG描画を使用しています。
+            </p>
+          </div>
+        </section>
+
+        <!-- Game Table View -->
+        <section id="game-view" class="game-view hidden" aria-label="対局テーブル">
+          <!-- Opponent Row -->
+          <div id="table-opponents" class="table-opponents"></div>
+
+          <!-- Center Tatami Arena -->
+          <div class="tatami-arena">
+            <!-- Deck -->
+            <div class="pile-zone">
+              <div class="pile-title">山札</div>
+              <button
+                type="button"
+                id="deck-button"
+                class="deck-stack"
+                aria-label="山札から1枚めくる"
+              >
+                <div class="deck-card-layer layer-2" aria-hidden="true"></div>
+                <div class="deck-card-layer layer-1" aria-hidden="true"></div>
+                <div id="deck-top-face" class="deck-top-face"></div>
+              </button>
+              <div class="pile-count">残り <strong id="deck-count">100</strong> 枚</div>
+            </div>
+
+            <!-- Active Flip Stage -->
+            <div class="flip-stage">
+              <div class="flip-card-wrap" id="flip-card-wrap">
+                <div class="flip-card-inner" id="flip-card-inner">
+                  <div class="flip-side flip-back" id="flip-card-back"></div>
+                  <div class="flip-side flip-front" id="flip-card-front"></div>
+                </div>
+              </div>
+              <div id="outcome-banner" class="outcome-banner outcome-idle">
+                「札をめくる」または山札をタップして開始
+              </div>
+            </div>
+
+            <!-- Field Discard Pool -->
+            <div class="pile-zone">
+              <div class="pile-title">場の札</div>
+              <div id="field-stack" class="field-stack">
+                <div id="field-pile-visual" class="field-pile-empty">なし</div>
+              </div>
+              <div class="pile-count">場の札 <strong id="field-count">0</strong> 枚</div>
+            </div>
+          </div>
+
+          <!-- Progress Bar -->
+          <div class="progress-wrap" aria-hidden="true">
+            <div id="deck-progress-bar" class="progress-fill"></div>
+          </div>
+
+          <!-- Player Dock -->
+          <div class="player-dock" id="player-dock">
+            <div class="player-dock-info">
+              <div id="player-dock-avatar" class="icon-frame size-md rarity-default"></div>
+              <div class="player-dock-meta">
+                <div class="dock-name-row">
+                  <span id="player-dock-name" class="dock-name">主将</span>
+                  <span id="player-turn-badge" class="turn-badge">あなたの番</span>
+                </div>
+                <div class="dock-hand-row">
+                  手札 <strong id="player-hand-count">0</strong> 枚
+                  <span id="player-delta" class="delta-pop"></span>
+                </div>
+              </div>
+            </div>
+
+            <div class="player-dock-controls">
+              <button type="button" id="btn-draw-card" class="btn-primary btn-draw">
+                札をめくる
+              </button>
+              <button
+                type="button"
+                id="btn-auto-play"
+                class="btn-secondary"
+                aria-pressed="false"
+              >
+                放置オート OFF
+              </button>
+              <button type="button" id="btn-cycle-speed" class="btn-ghost-dark">
+                速度: ふつう
+              </button>
+              <button type="button" id="btn-toggle-log" class="btn-ghost-dark">
+                履歴
+              </button>
+              <button type="button" id="btn-back-lobby" class="btn-ghost-dark">
+                ロビー
+              </button>
+            </div>
+          </div>
+
+          <!-- Battle Log Drawer -->
+          <aside id="log-drawer" class="log-drawer hidden" aria-label="めくり履歴">
+            <div class="log-head">
+              <h3>めくり履歴</h3>
+              <button type="button" id="btn-close-log" class="btn-close-sm" aria-label="閉じる">×</button>
+            </div>
+            <ul id="log-list" class="log-list"></ul>
+          </aside>
+        </section>
+      </main>
+
+      <!-- Result Modal -->
+      <div id="result-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="result-title">
+        <div class="modal-card result-card">
+          <div class="result-header">
+            <span class="result-seal">終局</span>
+            <h2 id="result-title">対局結果</h2>
+            <p id="result-subtitle" class="result-subtitle"></p>
+          </div>
+          <ol id="result-rankings" class="result-rankings"></ol>
+          <div id="result-highlights" class="result-highlights"></div>
+          <div class="result-actions">
+            <button type="button" id="btn-rematch" class="btn-primary">同じ相手でもう一戦</button>
+            <button type="button" id="btn-change-opponents" class="btn-secondary-light">相手を選び直す</button>
+            <button type="button" id="btn-result-log" class="btn-ghost-light">めくり履歴を見る</button>
+          </div>
+        </div>
+      </div>
+
+      <!-- Character Picker / Encyclopedia Modal -->
+      <div id="char-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="char-modal-title">
+        <div class="modal-card modal-wide">
+          <div class="modal-head">
+            <div>
+              <h2 id="char-modal-title">副将一覧（786キャラ）</h2>
+              <p id="char-modal-sub" class="modal-sub">対戦相手として指名できます</p>
+            </div>
+            <button type="button" id="btn-close-char-modal" class="btn-close" aria-label="閉じる">×</button>
+          </div>
+
+          <div class="char-filters">
+            <input
+              id="char-search-input"
+              type="search"
+              placeholder="副将名で検索（例：信長、呂布、張角）"
+            />
+            <select id="char-rarity-filter" aria-label="レア度で絞り込み">
+              <option value="ALL">すべてのレア度</option>
+              <option value="EX">EX</option>
+              <option value="MR聖">MR聖</option>
+              <option value="MR">MR</option>
+              <option value="MRアバター">MRアバター</option>
+              <option value="UR閃">UR閃</option>
+              <option value="UR閃アバター">UR閃アバター</option>
+              <option value="UR">UR</option>
+              <option value="URアバター">URアバター</option>
+              <option value="SSR">SSR</option>
+              <option value="SSRアバター">SSRアバター</option>
+              <option value="SR">SR</option>
+              <option value="R">R</option>
+            </select>
+            <select id="char-job-filter" aria-label="職業で絞り込み">
+              <option value="ALL">すべての職業</option>
+              <option value="武将">武将</option>
+              <option value="謀士">謀士</option>
+              <option value="弓将">弓将</option>
+              <option value="その他">その他</option>
+            </select>
+            <span id="char-filter-count" class="filter-count">786件</span>
+          </div>
+
+          <div id="char-grid" class="char-grid"></div>
+        </div>
+      </div>
+
+      <!-- Rules & Hyakunin Isshu Encyclopedia Modal -->
+      <div id="rules-modal" class="modal-backdrop hidden" role="dialog" aria-modal="true" aria-labelledby="rules-modal-title">
+        <div class="modal-card modal-wide">
+          <div class="modal-head">
+            <div>
+              <h2 id="rules-modal-title">ルール・小倉百人一首 全100首</h2>
+              <p class="modal-sub">坊主めくりの遊び方と著作権について</p>
+            </div>
+            <button type="button" id="btn-close-rules-modal" class="btn-close" aria-label="閉じる">×</button>
+          </div>
+
+          <div class="rules-summary-grid">
+            <div class="rule-card rc-tono"><strong>殿（66枚）</strong><span>その札を手札に加えます。</span></div>
+            <div class="rule-card rc-hime"><strong>姫（21枚）</strong><span>場の札をすべて総取りします。</span></div>
+            <div class="rule-card rc-bozu"><strong>坊主（12枚）</strong><span>自分の手札をすべて場へ出します。</span></div>
+            <div class="rule-card rc-semi"><strong>蝉丸（1枚）</strong><span>ルールON時、全員の手札を場へ没収！</span></div>
+          </div>
+
+          <p class="copyright-box">
+            <strong>著作権について：</strong>小倉百人一首（藤原定家撰・13世紀成立）の和歌原文は著作権保護期間が満了したパブリックドメインです。当ゲームの札イラストは現代メーカーの絵柄を転載せず、独自のSVGベクターで描画しています。なお副将アイコン・データはユーザーが提供した個人アーカイブから取得したものです。
+          </p>
+
+          <div class="poem-filter-bar" id="poem-filter-bar">
+            <button type="button" class="poem-pill active" data-poem-filter="all">すべて (100)</button>
+            <button type="button" class="poem-pill" data-poem-filter="tono">殿 (66)</button>
+            <button type="button" class="poem-pill" data-poem-filter="hime">姫 (21)</button>
+            <button type="button" class="poem-pill" data-poem-filter="bozu">坊主 (12)</button>
+            <button type="button" class="poem-pill" data-poem-filter="semimaru">蝉丸 (1)</button>
+            <button type="button" class="poem-pill" data-poem-filter="emperor">天皇・上皇 (8)</button>
+          </div>
+
+          <div id="poem-list" class="poem-list"></div>
+        </div>
+      </div>
+    </div>
+
+    <script type="module" src="js/main.js"></script>
+  </body>
+</html>
