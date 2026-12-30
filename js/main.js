@@ -263,7 +263,13 @@ function switchToOnlineMode() {
   if (!appState.onlineBackendAvailable) {
     const saved = getSavedOnlineUrl();
     if (saved) {
-      window.location.href = saved;
+      try {
+        const target = new URL(saved);
+        target.searchParams.set('mode', 'online');
+        window.location.href = target.toString();
+      } catch {
+        window.location.href = saved;
+      }
       return;
     }
     openBridgeModal();
@@ -1622,7 +1628,13 @@ function bindEvents() {
     }
     appState.onlineExternalUrl = saved;
     closeBridgeModal();
-    window.location.href = saved;
+    try {
+      const target = new URL(saved);
+      target.searchParams.set('mode', 'online');
+      window.location.href = target.toString();
+    } catch {
+      window.location.href = saved;
+    }
   });
 
   // Profile name inputs

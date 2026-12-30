@@ -9,7 +9,7 @@ export const GITHUB_PAGES_URL = 'https://t-matsumon.github.io/hcsj_nenga/';
  * Set this to your deployed Cloudflare Workers URL once created,
  * e.g. 'https://houchi-mekuri.<your-subdomain>.workers.dev'.
  */
-export const DEFAULT_ONLINE_URL = '';
+export const DEFAULT_ONLINE_URL = 'https://houchi-mekuri.matsumon.workers.dev';
 
 const ONLINE_URL_STORAGE_KEY = 'hcsj_online_url';
 

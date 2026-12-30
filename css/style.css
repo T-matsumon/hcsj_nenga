@@ -32,6 +32,8 @@ html,
 body {
   margin: 0;
   padding: 0;
+  width: 100%;
+  max-width: 100%;
   min-height: 100%;
   font-family: var(--font-sans);
   color: var(--washi);
@@ -48,6 +50,7 @@ body {
     linear-gradient(160deg, var(--tatami-light) 0%, var(--tatami-mid) 50%, var(--tatami-deep) 100%);
   -webkit-font-smoothing: antialiased;
   overflow-x: hidden;
+  overflow-x: clip;
   -webkit-tap-highlight-color: transparent;
 }
 
@@ -67,10 +70,13 @@ button {
 }
 
 .app-shell {
+  width: 100%;
+  max-width: 100%;
   min-height: 100dvh;
   display: flex;
   flex-direction: column;
-  padding-bottom: env(safe-area-inset-bottom, 0px);
+  overflow-x: clip;
+  padding-bottom: calc(14px + env(safe-area-inset-bottom, 0px));
 }
 
 /* Header */
@@ -79,7 +85,7 @@ button {
   align-items: center;
   justify-content: space-between;
   gap: 10px;
-  padding: 10px 16px;
+  padding: calc(10px + env(safe-area-inset-top, 0px)) calc(16px + env(safe-area-inset-right, 0px)) 10px calc(16px + env(safe-area-inset-left, 0px));
   background: linear-gradient(180deg, rgba(28, 17, 13, 0.95), rgba(20, 12, 9, 0.9));
   border-bottom: 1.5px solid rgba(213, 171, 85, 0.42);
   box-shadow: 0 6px 20px rgba(0, 0, 0, 0.35);
@@ -169,6 +175,7 @@ button {
 .main-container {
   flex: 1;
   width: 100%;
+  min-width: 0;
   max-width: 1180px;
   margin: 0 auto;
   padding: 14px 14px 22px;
@@ -176,6 +183,9 @@ button {
 
 /* Mode Tabs */
 .lobby-wrapper {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
   display: flex;
   flex-direction: column;
   gap: 14px;
@@ -183,7 +193,7 @@ button {
 
 .mode-tabs {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 8px;
   background: rgba(14, 24, 18, 0.62);
   padding: 5px;
@@ -237,6 +247,9 @@ button {
 
 /* Panels */
 .panel {
+  min-width: 0;
+  max-width: 100%;
+  overflow-wrap: anywhere;
   background: linear-gradient(180deg, #fffdf8 0%, #f5ecda 100%);
   color: var(--sumi);
   border: 1.5px solid #c9a662;
@@ -550,9 +563,16 @@ button {
 /* Offline Lobby Layout */
 .lobby-grid {
   display: grid;
-  grid-template-columns: 1.35fr 1fr;
+  grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr);
   gap: 16px;
   align-items: start;
+}
+
+.lobby-grid > *,
+.online-entry-grid > *,
+.room-body-grid > * {
+  min-width: 0;
+  max-width: 100%;
 }
 
 .opponent-slots {
@@ -631,14 +651,22 @@ button {
 }
 
 /* Online Lobby */
+.online-lobby {
+  width: 100%;
+  min-width: 0;
+  max-width: 100%;
+}
+
 .online-entry-grid {
   display: grid;
-  grid-template-columns: 1fr 1.15fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
   gap: 16px;
   align-items: start;
 }
 
 .online-card {
+  min-width: 0;
+  max-width: 100%;
   padding: 12px;
   border-radius: 12px;
   background: #fffdf8;
@@ -665,13 +693,17 @@ button {
 
 .join-room-row {
   display: flex;
+  width: 100%;
+  min-width: 0;
   gap: 8px;
   margin-top: 8px;
 }
 
 .join-room-row input {
-  flex: 1;
+  width: 0;
+  flex: 1 1 0%;
   min-width: 0;
+  max-width: 100%;
   padding: 10px 12px;
   border-radius: 10px;
   border: 1.5px solid #d7c5a6;
@@ -679,7 +711,7 @@ button {
   color: var(--sumi);
   font-size: 15px;
   font-weight: 700;
-  letter-spacing: 0.08em;
+  letter-spacing: 0.04em;
 }
 
 .join-room-row input:focus {
@@ -688,7 +720,8 @@ button {
 }
 
 .btn-join {
-  min-width: 72px;
+  flex-shrink: 0;
+  min-width: 66px;
 }
 
 .room-top-bar {
@@ -752,7 +785,7 @@ button {
 
 .room-body-grid {
   display: grid;
-  grid-template-columns: 1.2fr 1fr;
+  grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr);
   gap: 16px;
 }
 
@@ -971,6 +1004,8 @@ button {
 
 .player-name-field input {
   width: 100%;
+  min-width: 0;
+  max-width: 100%;
   padding: 9px 11px;
   border-radius: 9px;
   border: 1.5px solid #d7c5a6;
@@ -2296,7 +2331,7 @@ button {
   .lobby-grid,
   .online-entry-grid,
   .room-body-grid {
-    grid-template-columns: 1fr;
+    grid-template-columns: minmax(0, 1fr);
   }
 
   .stamp-bar {
@@ -2306,7 +2341,7 @@ button {
 
 @media (max-width: 640px) {
   .top-header {
-    padding: 8px 8px;
+    padding: calc(8px + env(safe-area-inset-top, 0px)) calc(8px + env(safe-area-inset-right, 0px)) 8px calc(8px + env(safe-area-inset-left, 0px));
     gap: 5px;
   }
 
@@ -2370,10 +2405,39 @@ button {
     padding: 8px 5px;
   }
 
+  .color-picker-row {
+    gap: 6px 8px;
+    padding: 8px 10px;
+  }
+
+  .color-swatches {
+    gap: 5px;
+  }
+
+  .color-swatch {
+    width: 22px;
+    height: 22px;
+  }
+
+  .online-seat-list {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .room-code-box strong {
+    font-size: 20px;
+    letter-spacing: 0.12em;
+    padding: 3px 9px;
+  }
+
   .player-name-field input,
   .join-room-row input,
   .char-filters input {
     font-size: 16px;
+  }
+
+  .join-room-row input {
+    padding: 9px 10px;
+    letter-spacing: 0.02em;
   }
 
   /* Compact mobile game table: fits opponents + 3-col arena + draw + 8 stamps on one phone screen! */

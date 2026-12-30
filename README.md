@@ -4,6 +4,7 @@
 GitHub Pages（オフライン版）と **Cloudflare Workers + Durable Objects（オンライン対戦版）** の両方に対応しており、右上ボタンから相互に行き来できます。
 
 - **オフライン版（GitHub Pages）**: https://t-matsumon.github.io/hcsj_nenga/
+- **オンライン版（Cloudflare Workers）**: https://houchi-mekuri.matsumon.workers.dev/?mode=online
 - **コラボ除外の全786副将を収録**: [data/characters.json](data/characters.json) / `assets/characters/*.webp`（`128×128` WebP 最適化済み・計 3.42 MB）
 - **小倉百人一首 全100首（パブリックドメイン）**: [data/hyakunin_isshu.json](data/hyakunin_isshu.json) ＋独自SVG絵札
 - **8種スタンプ（左右吹き出し演出）**: `よろしく！` / `ナイス！` / `ありがと！` / `やばい…` / `姫こい！！` / `いただき♪` / `圧勝〜♪` / `どんまい`
