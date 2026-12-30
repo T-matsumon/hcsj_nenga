@@ -446,6 +446,7 @@ export class RoomCore {
     if (this.logHistory.length > MAX_LOG_ENTRIES) {
       this.logHistory.length = MAX_LOG_ENTRIES;
     }
+    this.game.history = [];
 
     if (this.game.finished) {
       this.phase = 'finished';

@@ -71,6 +71,8 @@ const appState = {
   onlineConnStatus: 'idle',
   onlineLastFlipTurn: 0,
   onlineResultShownForRoom: false,
+  onlineDrawPending: false,
+  onlineDrawPendingTimer: null,
   // Stamps
   lastStampSentAt: 0,
   cooldownTimer: null,
@@ -191,6 +193,11 @@ function clearTimers() {
     window.clearTimeout(appState.cpuStampTimer);
     appState.cpuStampTimer = null;
   }
+  if (appState.onlineDrawPendingTimer) {
+    window.clearTimeout(appState.onlineDrawPendingTimer);
+    appState.onlineDrawPendingTimer = null;
+  }
+  appState.onlineDrawPending = false;
   appState.isAnimatingFlip = false;
 }
 
@@ -770,8 +777,26 @@ function connectToOnlineRoom(roomCode) {
           el.className = `conn-pill ${info.cls}`;
         }
       }
+      if (status !== 'connected') {
+        if (appState.onlineDrawPendingTimer) {
+          window.clearTimeout(appState.onlineDrawPendingTimer);
+          appState.onlineDrawPendingTimer = null;
+        }
+        appState.onlineDrawPending = false;
+        if (appState.mode === 'online' && appState.currentView === 'game' && appState.onlineRoomState) {
+          renderOnlineGameTable(appState.onlineRoomState);
+        }
+      }
     },
     onError: (msg) => {
+      if (appState.onlineDrawPendingTimer) {
+        window.clearTimeout(appState.onlineDrawPendingTimer);
+        appState.onlineDrawPendingTimer = null;
+      }
+      appState.onlineDrawPending = false;
+      if (appState.mode === 'online' && appState.currentView === 'game' && appState.onlineRoomState) {
+        renderOnlineGameTable(appState.onlineRoomState);
+      }
       showToast(msg, 3200);
     },
     onStamp: (evt) => {
@@ -782,7 +807,9 @@ function connectToOnlineRoom(roomCode) {
       animateCardFlip(action, {
         flipGap: 90,
         onRevealed: () => {
-          // state snapshot handles counts/buttons
+          if (appState.mode === 'online' && appState.onlineRoomState) {
+            renderOnlineGameTable(appState.onlineRoomState);
+          }
         },
       });
     },
@@ -828,12 +855,19 @@ function copyInviteUrl(roomCode) {
 
 function handleOnlineState(snapshot) {
   appState.onlineRoomState = snapshot;
+  if (appState.onlineDrawPendingTimer) {
+    window.clearTimeout(appState.onlineDrawPendingTimer);
+    appState.onlineDrawPendingTimer = null;
+  }
+  appState.onlineDrawPending = false;
+
   const mySeat = snapshot.seats.find((s) => s.id === snapshot.yourId);
   if (mySeat) {
     appState.playerColorIndex = mySeat.colorIndex;
   }
 
   if (snapshot.phase === 'lobby') {
+    clearTimers();
     appState.onlineLastFlipTurn = 0;
     appState.onlineResultShownForRoom = false;
     $('result-modal').classList.add('hidden');
@@ -848,8 +882,15 @@ function handleOnlineState(snapshot) {
 
   // playing or finished
   const firstEnter = appState.currentView !== 'game';
-  if (firstEnter) {
-    clearStampStages();
+  const isFreshMatch =
+    snapshot.phase === 'playing' &&
+    snapshot.game &&
+    snapshot.game.turnCount === 0 &&
+    !snapshot.game.lastAction;
+
+  if (firstEnter || isFreshMatch) {
+    clearTimers();
+    if (firstEnter) clearStampStages();
     $('result-modal').classList.add('hidden');
     $('log-drawer').classList.add('hidden');
     $('deck-top-face').innerHTML = renderCardBackHtml();
@@ -859,13 +900,14 @@ function handleOnlineState(snapshot) {
       $('flip-card-inner').classList.remove('is-flipped');
       const banner = $('outcome-banner');
       banner.className = 'outcome-banner outcome-idle';
-      banner.innerHTML = '対局開始！自分の番に「札をめくる」をタップ';
+      banner.style.removeProperty('--p-color');
+      banner.textContent = '対局開始！自分の番に「札をめくる」をタップ';
     } else {
       $('flip-card-front').innerHTML = renderKarutaCardHtml(snapshot.game.lastAction.card);
       $('flip-card-inner').classList.add('is-flipped');
       updateOutcomeBanner(snapshot.game.lastAction);
     }
-    showView('game');
+    if (firstEnter) showView('game');
   }
 
   $('online-game-bar').classList.remove('hidden');
@@ -1002,7 +1044,7 @@ function renderOnlineGameTable(snapshot) {
     badge.className = 'turn-badge waiting';
   }
 
-  const canDraw = isMyTurn && !appState.isAnimatingFlip && !snapshot.isSpectator;
+  const canDraw = isMyTurn && !appState.isAnimatingFlip && !appState.onlineDrawPending && !snapshot.isSpectator;
   $('btn-draw-card').disabled = !canDraw;
   $('deck-button').disabled = !canDraw;
   $('btn-auto-play').classList.add('hidden');
@@ -1470,6 +1512,20 @@ function renderGameTable() {
 
 function performDrawStep() {
   if (appState.mode === 'online') {
+    if (appState.onlineDrawPending || appState.isAnimatingFlip) return;
+    appState.onlineDrawPending = true;
+    $('btn-draw-card').disabled = true;
+    $('deck-button').disabled = true;
+    if (appState.onlineDrawPendingTimer) {
+      window.clearTimeout(appState.onlineDrawPendingTimer);
+    }
+    appState.onlineDrawPendingTimer = window.setTimeout(() => {
+      appState.onlineDrawPendingTimer = null;
+      appState.onlineDrawPending = false;
+      if (appState.mode === 'online' && appState.onlineRoomState) {
+        renderOnlineGameTable(appState.onlineRoomState);
+      }
+    }, 2000);
     appState.onlineClient?.send({ type: 'draw' });
     return;
   }
