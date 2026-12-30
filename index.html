@@ -182,6 +182,15 @@
                 </label>
               </div>
 
+              <div class="speed-row deck-size-row">
+                <span class="speed-label">枚数（短縮版）</span>
+                <div class="segmented" role="group" aria-label="山札の枚数">
+                  <button type="button" class="seg-btn" data-deck-size="30">30枚</button>
+                  <button type="button" class="seg-btn" data-deck-size="50">50枚</button>
+                  <button type="button" class="seg-btn active" data-deck-size="100">100枚</button>
+                </div>
+              </div>
+
               <div class="speed-row">
                 <span class="speed-label">進行スピード</span>
                 <div class="segmented" role="group" aria-label="進行スピード">
@@ -255,6 +264,15 @@
                     </div>
                   </div>
 
+                  <div class="count-picker-row">
+                    <span class="color-picker-label">枚数</span>
+                    <div class="segmented" id="online-create-deck" role="group" aria-label="山札の枚数">
+                      <button type="button" class="seg-btn" data-create-deck="30">30枚</button>
+                      <button type="button" class="seg-btn" data-create-deck="50">50枚</button>
+                      <button type="button" class="seg-btn active" data-create-deck="100">100枚</button>
+                    </div>
+                  </div>
+
                   <button type="button" id="btn-create-room" class="btn-primary btn-start">
                     新しいルームを作成
                   </button>
@@ -322,6 +340,15 @@
                       <button type="button" class="seg-btn" data-room-max="6">6</button>
                       <button type="button" class="seg-btn" data-room-max="7">7</button>
                       <button type="button" class="seg-btn" data-room-max="8">8</button>
+                    </div>
+                  </div>
+
+                  <div class="count-picker-row">
+                    <span class="color-picker-label">枚数</span>
+                    <div class="segmented" id="room-deck-picker" role="group" aria-label="山札の枚数変更">
+                      <button type="button" class="seg-btn" data-room-deck="30">30枚</button>
+                      <button type="button" class="seg-btn" data-room-deck="50">50枚</button>
+                      <button type="button" class="seg-btn" data-room-deck="100">100枚</button>
                     </div>
                   </div>
 
@@ -497,6 +524,10 @@
           </div>
           <ol id="result-rankings" class="result-rankings"></ol>
           <div id="result-highlights" class="result-highlights"></div>
+          <div class="result-share-row">
+            <button type="button" id="btn-share-x" class="btn-share-x">𝕏 でリザルトを共有</button>
+            <button type="button" id="btn-copy-result" class="btn-secondary-light btn-copy-result">結果をコピー</button>
+          </div>
           <div class="result-actions">
             <button type="button" id="btn-rematch" class="btn-primary">同じ相手でもう一戦</button>
             <button type="button" id="btn-change-opponents" class="btn-secondary-light">相手を選び直す</button>

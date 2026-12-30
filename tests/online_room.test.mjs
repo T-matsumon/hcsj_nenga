@@ -4,8 +4,9 @@ import path from 'node:path';
 import test from 'node:test';
 import { fileURLToPath } from 'node:url';
 
-import { MAX_PLAYERS, MIN_PLAYERS, STAMPS } from '../js/constants.js';
-import { createGameState, drawCard, getRankings, shuffleDeck } from '../js/engine.js';
+import { DECK_SIZES, DEFAULT_DECK_SIZE, MAX_PLAYERS, MIN_PLAYERS, STAMPS } from '../js/constants.js';
+import { buildDeck, createGameState, drawCard, getRankings, shuffleDeck } from '../js/engine.js';
+import { buildResultShareText, buildXIntentUrl, estimateXWeightedLength } from '../js/share.js';
 import { RoomCore, generateRoomCode, normalizeRoomCode } from '../worker/roomLogic.js';
 
 const __dirname = path.dirname(fileURLToPath(import.meta.url));
@@ -178,4 +179,114 @@ test('RoomCore enforces bot removal and serialization round-trip', () => {
   assert.equal(restored.seats.length, 1);
   // Cannot start with only 1 player
   assert.equal(restored.startGame('host').ok, false);
+});
+
+test('buildDeck creates balanced unique 30, 50, and 100 card decks respecting semimaruRule', () => {
+  assert.deepEqual(DECK_SIZES, [30, 50, 100]);
+  assert.equal(DEFAULT_DECK_SIZE, 100);
+
+  for (const size of [30, 50, 100]) {
+    const withSemi = buildDeck(poems, size, { semimaruRule: true });
+    assert.equal(withSemi.length, size);
+    assert.equal(new Set(withSemi.map((p) => p.number)).size, size);
+    assert.equal(withSemi.filter((p) => p.isSemimaru).length, 1);
+
+    if (size === 30) {
+      assert.equal(withSemi.filter((p) => p.type === 'bozu' && !p.isSemimaru).length, 4);
+      assert.equal(withSemi.filter((p) => p.type === 'hime').length, 6);
+      assert.equal(withSemi.filter((p) => p.type === 'tono').length, 19);
+    } else if (size === 50) {
+      assert.equal(withSemi.filter((p) => p.type === 'bozu' && !p.isSemimaru).length, 6);
+      assert.equal(withSemi.filter((p) => p.type === 'hime').length, 10);
+      assert.equal(withSemi.filter((p) => p.type === 'tono').length, 33);
+    }
+
+    if (size < 100) {
+      const withoutSemi = buildDeck(poems, size, { semimaruRule: false });
+      assert.equal(withoutSemi.length, size);
+      assert.equal(withoutSemi.filter((p) => p.isSemimaru).length, 0);
+    }
+  }
+});
+
+test('RoomCore plays 30 and 50 card matches and preserves deckSize across rematch', () => {
+  const room = new RoomCore('SHRT30', poems, { maxPlayers: 4, deckSize: 30 });
+  room.joinClient({ clientId: 'h', name: '主将' });
+  room.addBot('h', {});
+  assert.equal(room.getSummary().deckSize, 30);
+
+  assert.equal(room.updateSettings('h', { deckSize: 50 }).ok, true);
+  assert.equal(room.startGame('h').ok, true);
+  assert.equal(room.getPublicSnapshot('h').game.initialDeckSize, 50);
+  assert.equal(room.getPublicSnapshot('h').game.deckCount, 50);
+
+  while (room.phase === 'playing') {
+    const active = room.game.players[room.game.turnIndex];
+    if (active.isHuman) {
+      assert.equal(room.performDraw(active.id).ok, true);
+    } else {
+      assert.equal(room.performDraw(null, { isBotStep: true }).ok, true);
+    }
+  }
+  assert.equal(room.phase, 'finished');
+  assert.equal(room.rematch('h').ok, true);
+  assert.equal(room.getPublicSnapshot('h').game.deckCount, 50);
+
+  // Switch to 30 cards after returning to lobby
+  assert.equal(room.backToLobby('h').ok, true);
+  assert.equal(room.updateSettings('h', { deckSize: 30 }).ok, true);
+  assert.equal(room.startGame('h').ok, true);
+  assert.equal(room.getPublicSnapshot('h').game.initialDeckSize, 30);
+  assert.equal(room.getPublicSnapshot('h').game.deckCount, 30);
+});
+
+test('buildResultShareText stays within 280 X weighted chars and strips ?room= param', () => {
+  const rankings8 = Array.from({ length: 8 }, (_, i) => ({
+    rank: i + 1,
+    count: 20 - i * 2,
+    player: {
+      id: `p${i}`,
+      name: `とても長い副将名テスト${i + 1}`,
+      isHuman: i === 0,
+    },
+  }));
+
+  const textOffline = buildResultShareText({
+    mode: 'offline',
+    deckSize: 30,
+    rankings: rankings8.slice(0, 4),
+    highlights: { semimaruDrawer: 'とても長い副将名テスト1', topHime: { name: 'A', value: 6 } },
+    yourId: 'p0',
+    shareUrl: 'https://t-matsumon.github.io/hcsj_nenga/',
+  });
+  assert.ok(textOffline.includes('30枚短縮版'));
+  assert.ok(textOffline.includes('#放置少女 #放置めくり'));
+  assert.ok(estimateXWeightedLength(textOffline) <= 280, `length=${estimateXWeightedLength(textOffline)}`);
+
+  const textOnline = buildResultShareText({
+    mode: 'online',
+    deckSize: 50,
+    rankings: rankings8,
+    highlights: { topHime: { name: 'とても長い副将名テスト1', value: 9 } },
+    yourId: 'p2',
+    shareUrl: 'https://houchi-mekuri.matsumon.workers.dev/?mode=online&room=SECRET',
+  });
+  assert.ok(textOnline.includes('50枚短縮版'));
+  assert.ok(!textOnline.includes('SECRET'));
+  assert.ok(!textOnline.includes('room='));
+  assert.ok(estimateXWeightedLength(textOnline) <= 280, `length=${estimateXWeightedLength(textOnline)}`);
+
+  const textSpec = buildResultShareText({
+    mode: 'online',
+    deckSize: 100,
+    rankings: rankings8.slice(0, 3),
+    isSpectator: true,
+    shareUrl: 'https://houchi-mekuri.matsumon.workers.dev/?mode=online&room=ABC123',
+  });
+  assert.ok(textSpec.includes('観戦リザルト'));
+  assert.ok(!textSpec.includes('ABC123'));
+  assert.ok(estimateXWeightedLength(textSpec) <= 280);
+
+  const intent = buildXIntentUrl(textOffline);
+  assert.ok(intent.startsWith('https://twitter.com/intent/tweet?text='));
 });

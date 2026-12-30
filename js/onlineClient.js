@@ -56,11 +56,11 @@ export async function detectOnlineBackend(baseUrl = '') {
   }
 }
 
-export async function createOnlineRoom({ maxPlayers = 4, rules } = {}) {
+export async function createOnlineRoom({ maxPlayers = 4, deckSize = 100, rules } = {}) {
   const res = await fetch('/api/rooms', {
     method: 'POST',
     headers: { 'Content-Type': 'application/json' },
-    body: JSON.stringify({ maxPlayers, rules }),
+    body: JSON.stringify({ maxPlayers, deckSize, rules }),
   });
   const data = await res.json().catch(() => ({}));
   if (!res.ok || !data.ok || !data.roomCode) {
@@ -162,8 +162,13 @@ export class OnlineRoomClient {
       }
     });
 
-    ws.addEventListener('close', () => {
+    ws.addEventListener('close', (evt) => {
       this._clearPing();
+      if (evt && evt.code === 1000 && evt.reason === 'room_timeout') {
+        this.closedByUser = true;
+        this.onStatus('closed');
+        return;
+      }
       if (this.closedByUser) {
         this.onStatus('closed');
         return;

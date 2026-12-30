@@ -156,6 +156,7 @@ function handleRoomMessage(entry, client, rawText) {
     case 'update_settings':
       res = room.updateSettings(client.clientId, {
         maxPlayers: msg.maxPlayers,
+        deckSize: msg.deckSize,
         rules: msg.rules,
       });
       break;
@@ -245,6 +246,7 @@ const server = http.createServer(async (req, res) => {
     rooms.set(code, {
       core: new RoomCore(code, poems, {
         maxPlayers: body.maxPlayers ?? 4,
+        deckSize: body.deckSize ?? 100,
         rules: body.rules ?? undefined,
       }),
       sockets: new Set(),

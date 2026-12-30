@@ -28,6 +28,71 @@ export function shuffleDeck(cards, rng = Math.random) {
 }
 
 /**
+ * Builds a balanced deck for full (100) or shortened (30 / 50) Bozu Mekuri games.
+ */
+export function buildDeck(poems, deckSize = 100, rules = DEFAULT_RULES, rng = Math.random) {
+  if (!Array.isArray(poems)) return [];
+  const target = Math.round(Number(deckSize));
+  if (!Number.isFinite(target) || target >= poems.length) {
+    return shuffleDeck(poems, rng);
+  }
+
+  const semimaruPool = shuffleDeck(
+    poems.filter((p) => p.isSemimaru),
+    rng,
+  );
+  const bozuPool = shuffleDeck(
+    poems.filter((p) => p.type === 'bozu' && !p.isSemimaru),
+    rng,
+  );
+  const himePool = shuffleDeck(
+    poems.filter((p) => p.type === 'hime'),
+    rng,
+  );
+  const tonoPool = shuffleDeck(
+    poems.filter((p) => p.type === 'tono'),
+    rng,
+  );
+
+  const semimaruOn = Boolean(rules?.semimaruRule ?? DEFAULT_RULES.semimaruRule);
+  let counts;
+  if (target === 30) {
+    counts = semimaruOn
+      ? { semimaru: 1, bozu: 4, hime: 6, tono: 19 }
+      : { semimaru: 0, bozu: 4, hime: 6, tono: 20 };
+  } else if (target === 50) {
+    counts = semimaruOn
+      ? { semimaru: 1, bozu: 6, hime: 10, tono: 33 }
+      : { semimaru: 0, bozu: 6, hime: 11, tono: 33 };
+  } else {
+    const semiCount = semimaruOn && target >= 20 ? 1 : 0;
+    const rem = Math.max(0, target - semiCount);
+    const bozuCount = Math.round(rem * 0.12);
+    const himeCount = Math.round(rem * 0.21);
+    const tonoCount = Math.max(0, rem - bozuCount - himeCount);
+    counts = { semimaru: semiCount, bozu: bozuCount, hime: himeCount, tono: tonoCount };
+  }
+
+  const combined = [
+    ...semimaruPool.slice(0, counts.semimaru),
+    ...bozuPool.slice(0, counts.bozu),
+    ...himePool.slice(0, counts.hime),
+    ...tonoPool.slice(0, counts.tono),
+  ];
+
+  if (combined.length < target) {
+    const used = new Set(combined.map((p) => p.number));
+    const extras = shuffleDeck(
+      poems.filter((p) => !used.has(p.number)),
+      rng,
+    );
+    combined.push(...extras.slice(0, target - combined.length));
+  }
+
+  return shuffleDeck(combined.slice(0, target), rng);
+}
+
+/**
  * Creates initial immutable-friendly game state.
  */
 export function createGameState({ players, deck, rules = {} }) {
@@ -39,6 +104,7 @@ export function createGameState({ players, deck, rules = {} }) {
 
   return {
     rules: normalizedRules,
+    initialDeckSize: deck.length,
     deck: deck.slice(),
     field: [],
     turnIndex: 0,

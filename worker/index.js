@@ -53,6 +53,7 @@ export default {
             body: JSON.stringify({
               roomCode,
               maxPlayers: body.maxPlayers ?? 4,
+              deckSize: body.deckSize ?? 100,
               rules: body.rules ?? undefined,
             }),
           }),

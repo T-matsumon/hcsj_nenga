@@ -1,6 +1,7 @@
 import { renderCardBackHtml, renderKarutaCardHtml } from './cardArt.js';
-import { getSavedOnlineUrl, saveOnlineUrl } from './config.js';
+import { DEFAULT_ONLINE_URL, getSavedOnlineUrl, saveOnlineUrl } from './config.js';
 import {
+  DEFAULT_DECK_SIZE,
   MAX_PLAYERS,
   MIN_PLAYERS,
   PLAYER_COLORS,
@@ -9,9 +10,11 @@ import {
   getPlayerColor,
   getStampById,
   getStampSide,
+  normalizeDeckSize,
 } from './constants.js';
 import { getEndReaction, getOpponentReaction } from './dialogue.js';
 import {
+  buildDeck,
   createGameState,
   drawCard,
   getMatchHighlights,
@@ -24,6 +27,7 @@ import {
   detectOnlineBackend,
   lookupOnlineRoom,
 } from './onlineClient.js';
+import { buildResultShareText, buildXIntentUrl } from './share.js';
 import { soundFx } from './sound.js';
 
 const SPEED_CONFIG = {
@@ -48,6 +52,7 @@ const appState = {
   onlineExternalUrl: '',
   // Offline settings & game
   playerCount: 4, // 2..8
+  deckSize: DEFAULT_DECK_SIZE, // 30 | 50 | 100
   opponents: [], // length up to 7
   rules: {
     semimaruRule: true,
@@ -66,6 +71,7 @@ const appState = {
   deltaByPlayer: {},
   // Online state
   onlineCreateMax: 4,
+  onlineCreateDeckSize: DEFAULT_DECK_SIZE,
   onlineClient: null,
   onlineRoomState: null,
   onlineConnStatus: 'idle',
@@ -73,6 +79,7 @@ const appState = {
   onlineResultShownForRoom: false,
   onlineDrawPending: false,
   onlineDrawPendingTimer: null,
+  lastResultShareText: '',
   // Stamps
   lastStampSentAt: 0,
   cooldownTimer: null,
@@ -584,9 +591,13 @@ function renderLobby() {
   document.querySelectorAll('[data-player-count]').forEach((el) => {
     el.classList.toggle('active', Number(el.dataset.playerCount) === appState.playerCount);
   });
+  document.querySelectorAll('[data-deck-size]').forEach((el) => {
+    el.classList.toggle('active', Number(el.dataset.deckSize) === appState.deckSize);
+  });
   document.querySelectorAll('[data-speed]').forEach((el) => {
     el.classList.toggle('active', el.dataset.speed === appState.speed);
   });
+  $('btn-start-game').textContent = `対局開始（百人一首 ${appState.deckSize}枚）`;
 }
 
 function randomizeOpponents(filterFn) {
@@ -629,6 +640,9 @@ function renderOnlineLobby() {
 
   document.querySelectorAll('[data-create-max]').forEach((el) => {
     el.classList.toggle('active', Number(el.dataset.createMax) === appState.onlineCreateMax);
+  });
+  document.querySelectorAll('[data-create-deck]').forEach((el) => {
+    el.classList.toggle('active', Number(el.dataset.createDeck) === appState.onlineCreateDeckSize);
   });
 
   const room = appState.onlineRoomState;
@@ -723,6 +737,14 @@ function renderOnlineLobby() {
     btn.disabled = !isHost || val < room.seats.length;
   });
 
+  // Deck size picker (host only can edit)
+  const roomDeckSize = normalizeDeckSize(room.deckSize ?? DEFAULT_DECK_SIZE);
+  document.querySelectorAll('[data-room-deck]').forEach((btn) => {
+    const val = Number(btn.dataset.roomDeck);
+    btn.classList.toggle('active', val === roomDeckSize);
+    btn.disabled = !isHost;
+  });
+
   // Rule toggles
   const rSemi = $('online-rule-semimaru');
   const rHime = $('online-rule-hime-extra');
@@ -740,7 +762,7 @@ function renderOnlineLobby() {
   startBtn.textContent =
     room.seats.length < MIN_PLAYERS
       ? `あと${MIN_PLAYERS - room.seats.length}人必要（CPU追加可）`
-      : `${room.seats.length}人で対局開始`;
+      : `${room.seats.length}人で対局開始（${roomDeckSize}枚）`;
 
   $('online-host-hint').textContent = isHost
     ? '招待URLを送って友達を呼ぶか、「＋ CPU副将を追加」で好きな人数（2〜8人）にできます。'
@@ -999,9 +1021,10 @@ function renderOnlineGameTable(snapshot) {
   }
 
   // Deck & Field
+  const totalOnlineCards = game.initialDeckSize || snapshot.deckSize || DEFAULT_DECK_SIZE;
   $('deck-count').textContent = String(game.deckCount);
   $('field-count').textContent = String(game.fieldCount);
-  const progress = ((100 - game.deckCount) / 100) * 100;
+  const progress = Math.min(100, Math.max(0, ((totalOnlineCards - game.deckCount) / totalOnlineCards) * 100));
   $('deck-progress-bar').style.width = `${progress}%`;
   renderFieldVisual(game.fieldCount);
 
@@ -1052,8 +1075,16 @@ function renderOnlineGameTable(snapshot) {
   $('btn-back-lobby').textContent = snapshot.isHost ? '待機室' : '退出';
 }
 
+function getCleanShareUrl(isOnline) {
+  if (isOnline && DEFAULT_ONLINE_URL) {
+    return `${DEFAULT_ONLINE_URL.replace(/\/+$/, '')}/?mode=online`;
+  }
+  return `${window.location.origin}${window.location.pathname}`;
+}
+
 function showOnlineResultModal(snapshot) {
   const rankings = snapshot.game.rankings;
+  const totalCards = snapshot.game.initialDeckSize || snapshot.deckSize || DEFAULT_DECK_SIZE;
   const myEntry = rankings.find((r) => r.player.id === snapshot.yourId);
   const won = myEntry && myEntry.rank === 1;
   soundFx.playFanfare(Boolean(won));
@@ -1063,7 +1094,18 @@ function showOnlineResultModal(snapshot) {
     : won
       ? '祝・優勝！'
       : `終局（${myEntry?.rank ?? '-'}位）`;
-  $('result-subtitle').textContent = `百人一首 100枚をめくり終えました（場の残り：${snapshot.game.fieldCount}枚）`;
+  $('result-subtitle').textContent = `百人一首 ${totalCards}枚をめくり終えました（場の残り：${snapshot.game.fieldCount}枚）`;
+
+  appState.lastResultShareText = buildResultShareText({
+    mode: 'online',
+    deckSize: totalCards,
+    rankings,
+    highlights: snapshot.game.highlights,
+    yourId: snapshot.yourId,
+    isSpectator: snapshot.isSpectator,
+    fieldCount: snapshot.game.fieldCount,
+    shareUrl: getCleanShareUrl(true),
+  });
 
   const rankList = $('result-rankings');
   rankList.innerHTML = '';
@@ -1372,7 +1414,7 @@ function startGame() {
     })),
   ];
 
-  const deck = shuffleDeck(appState.poems);
+  const deck = buildDeck(appState.poems, appState.deckSize, appState.rules);
   appState.game = createGameState({ players, deck, rules: appState.rules });
   appState.speechByPlayer = {};
   appState.deltaByPlayer = {};
@@ -1453,9 +1495,10 @@ function renderGameTable() {
   }
 
   // Deck & Field piles
+  const totalCards = game.initialDeckSize || appState.deckSize || DEFAULT_DECK_SIZE;
   $('deck-count').textContent = String(game.deck.length);
   $('field-count').textContent = String(game.field.length);
-  const progress = ((100 - game.deck.length) / 100) * 100;
+  const progress = Math.min(100, Math.max(0, ((totalCards - game.deck.length) / totalCards) * 100));
   $('deck-progress-bar').style.width = `${progress}%`;
   renderFieldVisual(game.field.length);
 
@@ -1584,12 +1627,25 @@ function showResultModal() {
   if (!game) return;
 
   const rankings = getRankings(game);
+  const highlights = getMatchHighlights(game);
+  const totalCards = game.initialDeckSize || appState.deckSize || DEFAULT_DECK_SIZE;
   const humanEntry = rankings.find((r) => r.player.isHuman);
   const won = humanEntry && humanEntry.rank === 1;
   soundFx.playFanfare(Boolean(won));
 
   $('result-title').textContent = won ? '祝・優勝！' : `終局（${humanEntry?.rank ?? '-'}位）`;
-  $('result-subtitle').textContent = `百人一首 100枚をめくり終えました（場の残り：${game.field.length}枚）`;
+  $('result-subtitle').textContent = `百人一首 ${totalCards}枚をめくり終えました（場の残り：${game.field.length}枚）`;
+
+  appState.lastResultShareText = buildResultShareText({
+    mode: 'offline',
+    deckSize: totalCards,
+    rankings,
+    highlights,
+    yourId: 'human',
+    isSpectator: false,
+    fieldCount: game.field.length,
+    shareUrl: getCleanShareUrl(false),
+  });
 
   const rankList = $('result-rankings');
   rankList.innerHTML = '';
@@ -1616,7 +1672,7 @@ function showResultModal() {
     rankList.appendChild(li);
   }
 
-  renderHighlights(getMatchHighlights(game));
+  renderHighlights(highlights);
 
   $('btn-rematch').classList.remove('hidden');
   $('btn-rematch').textContent = '同じ相手でもう一戦';
@@ -1721,6 +1777,13 @@ function bindEvents() {
   $('btn-pick-player-icon').addEventListener('click', () => openCharModal('player'));
   $('btn-pick-online-icon').addEventListener('click', () => openCharModal('player'));
 
+  document.querySelectorAll('[data-deck-size]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      appState.deckSize = normalizeDeckSize(btn.dataset.deckSize);
+      renderLobby();
+    });
+  });
+
   document.querySelectorAll('[data-speed]').forEach((btn) => {
     btn.addEventListener('click', () => {
       appState.speed = btn.dataset.speed;
@@ -1738,12 +1801,20 @@ function bindEvents() {
     });
   });
 
+  document.querySelectorAll('[data-create-deck]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      appState.onlineCreateDeckSize = normalizeDeckSize(btn.dataset.createDeck);
+      renderOnlineLobby();
+    });
+  });
+
   $('btn-create-room').addEventListener('click', async () => {
     const btn = $('btn-create-room');
     btn.disabled = true;
     try {
       const code = await createOnlineRoom({
         maxPlayers: appState.onlineCreateMax,
+        deckSize: appState.onlineCreateDeckSize,
         rules: {
           semimaruRule: $('rule-semimaru').checked,
           himeExtraTurn: $('rule-hime-extra').checked,
@@ -1812,6 +1883,15 @@ function bindEvents() {
     });
   });
 
+  document.querySelectorAll('[data-room-deck]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      appState.onlineClient?.send({
+        type: 'update_settings',
+        deckSize: normalizeDeckSize(btn.dataset.roomDeck),
+      });
+    });
+  });
+
   $('online-rule-semimaru').addEventListener('change', sendOnlineSettingsPatch);
   $('online-rule-hime-extra').addEventListener('change', sendOnlineSettingsPatch);
   $('online-rule-emperor-extra').addEventListener('change', sendOnlineSettingsPatch);
@@ -1872,6 +1952,22 @@ function bindEvents() {
   });
 
   // Result modal actions
+  $('btn-share-x').addEventListener('click', () => {
+    if (!appState.lastResultShareText) return;
+    const intentUrl = buildXIntentUrl(appState.lastResultShareText);
+    window.open(intentUrl, '_blank', 'noopener,noreferrer');
+  });
+  $('btn-copy-result').addEventListener('click', () => {
+    if (!appState.lastResultShareText) return;
+    if (navigator.clipboard && typeof navigator.clipboard.writeText === 'function') {
+      navigator.clipboard
+        .writeText(appState.lastResultShareText)
+        .then(() => showToast('リザルトをコピーしました！'))
+        .catch(() => showToast('コピーに失敗しました'));
+    } else {
+      showToast('お使いのブラウザはコピーに非対応です');
+    }
+  });
   $('btn-rematch').addEventListener('click', () => {
     if (appState.mode === 'online') {
       appState.onlineClient?.send({ type: 'rematch' });

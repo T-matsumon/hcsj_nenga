@@ -5,21 +5,23 @@
  */
 
 import {
+  DEFAULT_DECK_SIZE,
   MAX_PLAYERS,
   MIN_PLAYERS,
   PLAYER_COLORS,
   STAMP_COOLDOWN_MS,
   getStampById,
   getStampSide,
+  normalizeDeckSize,
 } from '../js/constants.js';
 import { getEndReaction, getOpponentReaction } from '../js/dialogue.js';
 import {
   DEFAULT_RULES,
+  buildDeck,
   createGameState,
   drawCard,
   getMatchHighlights,
   getRankings,
-  shuffleDeck,
 } from '../js/engine.js';
 
 const ROOM_CODE_ALPHABET = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';
@@ -101,6 +103,7 @@ export class RoomCore {
     this.phase = options.phase ?? 'lobby'; // 'lobby' | 'playing' | 'finished'
     this.hostId = options.hostId ?? null;
     this.maxPlayers = clampMaxPlayers(options.maxPlayers ?? 4, MIN_PLAYERS);
+    this.deckSize = normalizeDeckSize(options.deckSize ?? DEFAULT_DECK_SIZE);
     this.rules = {
       semimaruRule: options.rules?.semimaruRule ?? DEFAULT_RULES.semimaruRule,
       himeExtraTurn: options.rules?.himeExtraTurn ?? DEFAULT_RULES.himeExtraTurn,
@@ -124,6 +127,7 @@ export class RoomCore {
       phase: this.phase,
       hostId: this.hostId,
       maxPlayers: this.maxPlayers,
+      deckSize: this.deckSize,
       rules: this.rules,
       seats: this.seats,
       spectators: this.spectators,
@@ -303,12 +307,15 @@ export class RoomCore {
     return { ok: false, error: '参加者が見つかりません' };
   }
 
-  updateSettings(clientId, { maxPlayers, rules } = {}) {
+  updateSettings(clientId, { maxPlayers, deckSize, rules } = {}) {
     if (clientId !== this.hostId) return { ok: false, error: 'ホストのみ設定を変更できます' };
     if (this.phase !== 'lobby') return { ok: false, error: '対局中は設定を変更できません' };
 
     if (maxPlayers !== undefined) {
       this.maxPlayers = clampMaxPlayers(maxPlayers, Math.max(MIN_PLAYERS, this.seats.length));
+    }
+    if (deckSize !== undefined) {
+      this.deckSize = normalizeDeckSize(deckSize);
     }
     if (rules && typeof rules === 'object') {
       if (typeof rules.semimaruRule === 'boolean') this.rules.semimaruRule = rules.semimaruRule;
@@ -366,7 +373,7 @@ export class RoomCore {
       return { ok: false, error: `対局には最低${MIN_PLAYERS}人必要です（CPU追加も可）` };
     }
 
-    const deck = shuffleDeck(this.poems, rng);
+    const deck = buildDeck(this.poems, this.deckSize, this.rules, rng);
     this.game = createGameState({
       players: this.seats.map((s) => ({
         id: s.id,
@@ -563,6 +570,7 @@ export class RoomCore {
       phase: this.phase,
       seatCount: this.seats.length,
       maxPlayers: this.maxPlayers,
+      deckSize: this.deckSize,
     };
   }
 
@@ -593,6 +601,7 @@ export class RoomCore {
 
       publicGame = {
         rules: this.game.rules,
+        initialDeckSize: this.game.initialDeckSize ?? this.deckSize,
         deckCount: this.game.deck.length,
         fieldCount: this.game.field.length,
         turnIndex: this.game.turnIndex,
@@ -623,6 +632,7 @@ export class RoomCore {
       phase: this.phase,
       hostId: this.hostId,
       maxPlayers: this.maxPlayers,
+      deckSize: this.deckSize,
       rules: this.rules,
       seats: this.seats.map((s) => ({
         id: s.id,

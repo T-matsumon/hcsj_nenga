@@ -9,6 +9,7 @@ import { RoomCore } from './roomLogic.js';
 
 const BOT_STEP_DELAY_MS = 1050;
 const IDLE_CLEANUP_MS = 2 * 60 * 60 * 1000;
+const STALE_ROOM_MS = 6 * 60 * 60 * 1000;
 
 export class GameRoom extends DurableObject {
   constructor(ctx, env) {
@@ -44,7 +45,7 @@ export class GameRoom extends DurableObject {
       await this.ctx.storage.setAlarm(Date.now() + BOT_STEP_DELAY_MS);
       return;
     }
-    await this.ctx.storage.deleteAlarm();
+    await this.ctx.storage.setAlarm(room.updatedAt + STALE_ROOM_MS);
   }
 
   sendToSocket(ws, payload) {
@@ -87,6 +88,7 @@ export class GameRoom extends DurableObject {
       }
       this.room = new RoomCore(roomCode, poems, {
         maxPlayers: body.maxPlayers ?? 4,
+        deckSize: body.deckSize ?? 100,
         rules: body.rules ?? undefined,
       });
       await this.saveRoom();
@@ -181,6 +183,7 @@ export class GameRoom extends DurableObject {
       case 'update_settings':
         res = room.updateSettings(clientId, {
           maxPlayers: msg.maxPlayers,
+          deckSize: msg.deckSize,
           rules: msg.rules,
         });
         break;
@@ -281,6 +284,25 @@ export class GameRoom extends DurableObject {
         this.broadcastShared({ type: 'draw_event', action: res.action });
         this.broadcastState();
       }
+      await this.scheduleNextAlarm();
+      return;
+    }
+
+    if (Date.now() - room.updatedAt >= STALE_ROOM_MS) {
+      this.broadcastShared({
+        type: 'error',
+        message: '長時間操作がなかったためルームを終了しました',
+      });
+      for (const ws of sockets) {
+        try {
+          ws.close(1000, 'room_timeout');
+        } catch {
+          // ignore already closed socket
+        }
+      }
+      await this.ctx.storage.deleteAll();
+      this.room = null;
+      return;
     }
 
     await this.scheduleNextAlarm();

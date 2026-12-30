@@ -5,6 +5,13 @@
 export const MIN_PLAYERS = 2;
 export const MAX_PLAYERS = 8;
 export const STAMP_COOLDOWN_MS = 1000;
+export const DECK_SIZES = [30, 50, 100];
+export const DEFAULT_DECK_SIZE = 100;
+
+export function normalizeDeckSize(val) {
+  const n = Math.round(Number(val));
+  return DECK_SIZES.includes(n) ? n : DEFAULT_DECK_SIZE;
+}
 
 export const PLAYER_COLORS = [
   { id: 'hi', name: '緋', hex: '#E04F45', soft: 'rgba(224, 79, 69, 0.22)', text: '#FF9E96', onLight: '#B42A22' },
